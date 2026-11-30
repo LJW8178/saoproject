@@ -19,3 +19,18 @@
 */
 
 // 아래에 코드를 작성하세요.
+$(document).ready(function() {
+    $(".web-btn").click(function() {
+        $(".web-btn").addClass("active")
+    });
+});
+$(document).ready(function() {
+    $(".pro-btn").click(function() {
+        $(".pro-btn").addClass("active")
+    });
+});
+$(document).ready(function() {
+    $(".pdf-btn").click(function() {
+        $(".pdf-btn").addClass("active")
+    });
+});

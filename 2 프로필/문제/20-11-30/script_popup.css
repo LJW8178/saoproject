@@ -33,16 +33,33 @@
 .popup {
   /* 기본 제공: 처음에는 숨깁니다. 아래에 나머지 속성을 작성하세요. */
   display: none;
+  position: fixed;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: 1440px; height: 1000px;
+  max-width: calc(100% - 32px);
+  max-height: calc(100dvh - 32px);
+  border: 1px solid #333;
+  background-color: #fff;
+  z-index: 1000;
 }
 
 .popup.active {
   /* 팝업이 나타나는 속성을 작성하세요. */
+  display: block;
 }
 
 .popup-close {
   /* 닫기 버튼의 위치와 모양을 작성하세요. */
+  position: absolute;
+  top: 28px; right: 30px;
+  width: 24px; height: 24px;
+  padding: 0; border: 0;
+  background-color: transparent;
+  cursor: pointer;
 }
 
 .popup-close img {
   /* 이미지의 표시 방식을 작성하세요. */
+  display: block;
 }
