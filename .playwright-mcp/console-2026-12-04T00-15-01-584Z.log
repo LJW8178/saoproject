@@ -1,0 +1,8 @@
+[  255510ms] [ERROR] Executing inline event handler violates the following Content Security Policy directive 'script-src 'nonce-kR3Ps4XKaPVZ2cw7NjRCTA' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:'. Note that 'unsafe-inline' is ignored if either a hash or nonce value is present in the source list. The action has been blocked. @ https://www.google.com/search?q=gdweb&oq=gdweb&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIGCAYQABgeMgYIBxAAGB4yBggIEAAYHjIGCAkQABge0gEIMjgwN2owajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8:1
+[ 1448561ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/js/sb_common.js?var=2026120434746650553508:1
+[ 1449224ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothic.woff2:1
+[ 1449225ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothicBold.woff2:1
+[ 1449688ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothic.woff:1
+[ 1449688ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothicBold.woff:1
+[ 1449740ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothic.ttf:1
+[ 1449740ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothicBold.ttf:1

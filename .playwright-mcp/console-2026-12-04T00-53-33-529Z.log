@@ -1,0 +1,4 @@
+[     416ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://gdweb.co.kr/_common/js/sb_common.js?var=2026120435610340103541:1
+[     766ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://gdweb.co.kr/_common/fonts/NanumBarunGothic.woff2:1
+[     766ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://gdweb.co.kr/_common/fonts/NanumBarunGothicBold.woff2:1
+[     803ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://gdweb.co.kr/_common/fonts/NanumBarunGothic.woff:1

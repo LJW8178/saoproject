@@ -1,0 +1,984 @@
+- generic [ref=f3e3]:
+  - progressbar [aria-hidden]
+  - generic [ref=f3e6]:
+    - navigation "사이트 전체":
+      - generic [ref=f3e8]:
+        - link "메인 콘텐츠로 건너뛰기" [ref=f3e9] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link "바닥글로 건너뛰기" [ref=f3e10] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - list "기본 탐색 데스크탑 메뉴" [ref=f3e11]:
+          - listitem [ref=f3e12]:
+            - link "behance.net으로 이동" [ref=f3e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f3e19]:
+            - link "둘러보기" [ref=f3e20] [cursor=pointer]:
+              - /url: /?tracking_source=nav20
+          - listitem [ref=f3e22]:
+            - link "직업" [ref=f3e23] [cursor=pointer]:
+              - /url: /joblist?tracking_source=nav20
+          - listitem [ref=f3e25]:
+            - generic [ref=f3e26] [cursor=pointer]:
+              - link "리소스" [ref=f3e29]:
+                - /url: /resources/commissions?tracking_source=nav20
+              - generic:
+                - generic:
+                  - button "리소스 옵션 열기"
+          - listitem [ref=f3e30]
+          - listitem [ref=f3e32]:
+            - generic [ref=f3e33] [cursor=pointer]:
+              - link "채용" [ref=f3e36]:
+                - /url: /hire?tracking_source=nav20
+              - generic:
+                - generic:
+                  - button "채용 옵션 열기"
+        - link "지금 구매" [ref=f3e38] [cursor=pointer]:
+          - /url: /pro?tracking_source=nav20&promoid=WG1BJ4QV&comparisonmodal=true
+        - list [ref=f3e40]:
+          - listitem [ref=f3e41]:
+            - button "로그인" [ref=f3e42] [cursor=pointer]
+        - generic [ref=f3e43]:
+          - link "adobe.com으로 이동" [ref=f3e46] [cursor=pointer]:
+            - /url: https://www.adobe.com?promoid=RTQCN3LX
+          - generic:
+            - generic:
+              - button "Adobe 옵션 열기"
+    - generic [ref=f3e58]:
+      - main [ref=f3e59]:
+        - generic [ref=f3e61]:
+          - generic [ref=f3e63]:
+            - button "검색 결과를 필터링하세요. 필터와 결과 사이를 전환하려면 F6 키를 누르세요." [ref=f3e64] [cursor=pointer]:
+              - generic [ref=f3e69]: 필터
+            - generic [ref=f3e72]:
+              - form "Behance 검색" [ref=f3e78]:
+                - generic:
+                  - generic [ref=f3e79] [cursor=pointer]:
+                    - generic [ref=f3e80]:
+                      - switch "webdesign 팔로우" [ref=f3e82]:
+                        - img "태그 추가" [ref=f3e83]
+                      - generic: 추천 항목 피드에서 관련 프로젝트를 보려면 이 태그를 팔로우하세요.
+                    - button "webdesign" [ref=f3e94]
+                  - combobox "Behance 검색": webdesign
+                - button "검색 지우기" [ref=f3e96] [cursor=pointer]
+              - navigation [ref=f3e99]:
+                - generic [ref=f3e100]:
+                  - link "프로젝트" [ref=f3e101] [cursor=pointer]:
+                    - /url: /search/projects/webdesign
+                  - link "인물" [ref=f3e102] [cursor=pointer]:
+                    - /url: /search/users/webdesign
+                  - link "에셋" [ref=f3e103] [cursor=pointer]:
+                    - /url: /search/assets/webdesign
+                  - link "이미지" [ref=f3e104] [cursor=pointer]:
+                    - /url: /search/images/webdesign
+                - button "이미지로 검색" [ref=f3e107] [cursor=pointer]
+            - button "정렬 - Recommended" [ref=f3e113] [cursor=pointer]:
+              - generic [ref=f3e117]: 추천
+          - region "검색 결과" [ref=f3e125]:
+            - generic [ref=f3e128]:
+              - region "추천 태그" [ref=f3e129]:
+                - generic [ref=f3e130]:
+                  - link "website" [ref=f3e131] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20website
+                  - link "landing page" [ref=f3e134] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20landing%20page
+                  - link "website design" [ref=f3e137] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20website%20design
+                  - link "ui/ux" [ref=f3e140] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20ui%2Fux
+                  - link "figma" [ref=f3e143] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20figma
+                  - link "ui design" [ref=f3e146] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20ui%20design
+                  - link "design" [ref=f3e149] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20design
+                  - link "user interface" [ref=f3e152] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20user%20interface
+                  - link "wordpress" [ref=f3e155] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20wordpress
+                  - link "ux design" [ref=f3e158] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20ux%20design
+              - region "검색 결과 수 및 필터" [ref=f3e161]:
+                - generic [ref=f3e162]: 10,000+ 결과 ("webdesign"에 대해)
+                - region "필터 태그"
+              - feed "프로젝트" [ref=f3e164]:
+                - article [ref=f3e165]:
+                  - generic "Home Decor E-commerce Website Design" [ref=f3e168]:
+                    - generic [ref=f3e169]:
+                      - generic [ref=f3e170]:
+                        - generic [ref=f3e171]:
+                          - generic:
+                            - img "Home Decor E-commerce Website Design"
+                          - button "무드보드에 추가 - Home Decor E-commerce Website Design 저장" [ref=f3e175] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Home Decor E-commerce Website Design" [ref=f3e179] [cursor=pointer]:
+                          - /url: /gallery/254390895/Home-Decor-E-commerce-Website-Design?tracking_source=search_projects|webdesign&l=0
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Home Decor E-commerce Website Design" [ref=f3e180] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/254390895/Home-Decor-E-commerce-Website-Design?tracking_source=search_projects%7Cwebdesign
+                                - text: Home Decor E-commerce Website Design
+                              - generic:
+                                - generic [aria-hidden]: "271"
+                                - generic: Home Decor E-commerce Website Design에 대해 271개 평가
+                                - generic [aria-hidden]: 2.1천
+                                - generic: Home Decor E-commerce Website Design에 대해 조회수 2,070회
+                            - link "Наташа Маркина | Дизайнер сайтов и презентаций" [ref=f3e186] [cursor=pointer]:
+                              - /url: https://www.behance.net/puschino4ka?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e187]:
+                  - generic "Court Watches - Web Design" [ref=f3e190]:
+                    - generic [ref=f3e191]:
+                      - generic [ref=f3e192]:
+                        - generic [ref=f3e193]:
+                          - generic:
+                            - img "Court Watches - Web Design"
+                          - button "무드보드에 추가 - Court Watches - Web Design 저장" [ref=f3e197] [cursor=pointer]: 저장
+                        - generic [ref=f3e200]:
+                          - group "다음에서 추천됨" [ref=f3e202]:
+                            - link "UI/UX" [ref=f3e204] [cursor=pointer]:
+                              - /url: https://www.behance.net/galleries/ui-ux/ui-ux
+                              - img "UI/UX" [ref=f3e205]
+                            - link "XD" [ref=f3e207] [cursor=pointer]:
+                              - /url: https://www.behance.net/galleries/XD
+                              - img "XD" [ref=f3e208]
+                          - link "프로젝트로의 링크 - Court Watches - Web Design" [ref=f3e209] [cursor=pointer]:
+                            - /url: /gallery/251524007/Court-Watches-Web-Design?tracking_source=search_projects|webdesign&l=1
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Court Watches - Web Design" [ref=f3e210] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/251524007/Court-Watches-Web-Design?tracking_source=search_projects%7Cwebdesign
+                                - text: Court Watches - Web Design
+                              - generic:
+                                - generic [aria-hidden]: "766"
+                                - generic: Court Watches - Web Design에 대해 766개 평가
+                                - generic [aria-hidden]: 1.2만
+                                - generic: Court Watches - Web Design에 대해 조회수 11,713회
+                            - button "여러 소유자" [ref=f3e215] [cursor=pointer]
+                - article [ref=f3e216]:
+                  - region "가장 중요한 부분에서 최고의 성과를 올리세요." [ref=f3e219]:
+                    - link "가장 중요한 부분에서 최고의 성과를 올리세요." [ref=f3e220] [cursor=pointer]:
+                      - /url: /pro?comparisonmodal=true&promoid=L3XTTJT4&trackingSource=search_projects|webdesign|project_cover_ad
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic "PRO"
+                              - heading "가장 중요한 부분에서 최고의 성과를 올리세요." [level=3]
+                              - link "지금 구매" [ref=f3e221] [cursor=pointer]:
+                                - /url: /pro?comparisonmodal=true&promoid=L3XTTJT4&trackingSource=search_projects|webdesign|project_cover_ad
+                        - generic: Behance Pro로 더 효율적으로 작업
+                - article [ref=f3e222]:
+                  - 'generic "Finance SaaS Landing Page: UI/UX Web Design" [ref=f3e225]':
+                    - generic [ref=f3e226]:
+                      - generic [ref=f3e227]:
+                        - generic [ref=f3e228]:
+                          - generic:
+                            - 'img "Finance SaaS Landing Page: UI/UX Web Design"'
+                          - 'button "무드보드에 추가 - Finance SaaS Landing Page: UI/UX Web Design 저장" [ref=f3e232] [cursor=pointer]': 저장
+                        - 'link "프로젝트로의 링크 - Finance SaaS Landing Page: UI/UX Web Design" [ref=f3e236] [cursor=pointer]':
+                          - /url: /gallery/257471629/Finance-SaaS-Landing-Page-UIUX-Web-Design?tracking_source=search_projects|webdesign&l=3
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - 'link "프로젝트로의 링크 - Finance SaaS Landing Page: UI/UX Web Design" [ref=f3e237] [cursor=pointer]':
+                                - /url: https://www.behance.net/gallery/257471629/Finance-SaaS-Landing-Page-UIUX-Web-Design?tracking_source=search_projects%7Cwebdesign
+                                - text: "Finance SaaS Landing Page: UI/UX Web Des..."
+                              - generic:
+                                - generic [aria-hidden]: "113"
+                                - generic: "Finance SaaS Landing Page: UI/UX Web Design에 대해 113개 평가"
+                                - generic [aria-hidden]: 2.1천
+                                - generic: "Finance SaaS Landing Page: UI/UX Web Design에 대해 조회수 2,097회"
+                            - button "여러 소유자" [ref=f3e242] [cursor=pointer]
+                - article [ref=f3e243]:
+                  - generic "Veya — Smart Bottle, UX/UI & Web Design & Mobile app" [ref=f3e246]:
+                    - generic [ref=f3e247]:
+                      - generic [ref=f3e248]:
+                        - generic [ref=f3e249]:
+                          - generic:
+                            - img "Veya — Smart Bottle, UX/UI & Web Design & Mobile app"
+                          - button "무드보드에 추가 - Veya — Smart Bottle, UX/UI & Web Design & Mobile app 저장" [ref=f3e253] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Veya — Smart Bottle, UX/UI & Web Design & Mobile app" [ref=f3e257] [cursor=pointer]:
+                          - /url: /gallery/254168633/Veya-Smart-Bottle-UXUI-Web-Design-Mobile-app?tracking_source=search_projects|webdesign&l=4
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Veya — Smart Bottle, UX/UI & Web Design & Mobile app" [ref=f3e258] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/254168633/Veya-Smart-Bottle-UXUI-Web-Design-Mobile-app?tracking_source=search_projects%7Cwebdesign
+                                - text: Veya — Smart Bottle, UX/UI & Web Design ...
+                              - generic:
+                                - generic [aria-hidden]: "298"
+                                - generic: Veya — Smart Bottle, UX/UI & Web Design & Mobile app에 대해 298개 평가
+                                - generic [aria-hidden]: 3.7천
+                                - generic: Veya — Smart Bottle, UX/UI & Web Design & Mobile app에 대해 조회수 3,717회
+                            - button "여러 소유자" [ref=f3e263] [cursor=pointer]
+                - article [ref=f3e264]:
+                  - generic "Corporate Website for Bloom Core Ventures" [ref=f3e267]:
+                    - generic [ref=f3e268]:
+                      - generic [ref=f3e269]:
+                        - generic [ref=f3e270]:
+                          - generic:
+                            - img "Corporate Website for Bloom Core Ventures"
+                          - button "무드보드에 추가 - Corporate Website for Bloom Core Ventures 저장" [ref=f3e274] [cursor=pointer]: 저장
+                          - generic [ref=f3e277]: 홍보됨
+                        - link "프로젝트로의 링크 - Corporate Website for Bloom Core Ventures" [ref=f3e281] [cursor=pointer]:
+                          - /url: /gallery/246602793/Corporate-Website-for-Bloom-Core-Ventures?tracking_source=search_projects|webdesign&l=5&bid=337703
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Corporate Website for Bloom Core Ventures" [ref=f3e282] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/246602793/Corporate-Website-for-Bloom-Core-Ventures?tracking_source=search_projects%7Cwebdesign
+                                - text: Corporate Website for Bloom Core Ventures
+                              - generic:
+                                - generic [aria-hidden]: "722"
+                                - generic: Corporate Website for Bloom Core Ventures에 대해 722개 평가
+                                - generic [aria-hidden]: 1.1만
+                                - generic: Corporate Website for Bloom Core Ventures에 대해 조회수 10,518회
+                            - button "여러 소유자" [ref=f3e287] [cursor=pointer]
+                - article [ref=f3e288]:
+                  - generic "BUDAPEST CULTURAL CENTER" [ref=f3e291]:
+                    - generic [ref=f3e292]:
+                      - generic [ref=f3e293]:
+                        - generic [ref=f3e294]:
+                          - generic:
+                            - img "BUDAPEST CULTURAL CENTER"
+                          - button "무드보드에 추가 - BUDAPEST CULTURAL CENTER 저장" [ref=f3e298] [cursor=pointer]: 저장
+                        - generic [ref=f3e301]:
+                          - group "다음에서 추천됨" [ref=f3e303]:
+                            - link "최고의 Behance" [ref=f3e305] [cursor=pointer]:
+                              - /url: http://www.behance.net
+                              - img "최고의 Behance" [ref=f3e306]
+                          - link "프로젝트로의 링크 - BUDAPEST CULTURAL CENTER" [ref=f3e307] [cursor=pointer]:
+                            - /url: /gallery/249211855/BUDAPEST-CULTURAL-CENTER?tracking_source=search_projects|webdesign&l=6
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - BUDAPEST CULTURAL CENTER" [ref=f3e308] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/249211855/BUDAPEST-CULTURAL-CENTER?tracking_source=search_projects%7Cwebdesign
+                                - text: BUDAPEST CULTURAL CENTER
+                              - generic:
+                                - generic [aria-hidden]: "850"
+                                - generic: BUDAPEST CULTURAL CENTER에 대해 850개 평가
+                                - generic [aria-hidden]: 9.5천
+                                - generic: BUDAPEST CULTURAL CENTER에 대해 조회수 9,451회
+                            - button "여러 소유자" [ref=f3e313] [cursor=pointer]
+                - article [ref=f3e314]:
+                  - generic "SYLVA Residences | Website Design" [ref=f3e317]:
+                    - generic [ref=f3e318]:
+                      - generic [ref=f3e319]:
+                        - generic [ref=f3e320]:
+                          - generic:
+                            - img "SYLVA Residences | Website Design"
+                          - button "무드보드에 추가 - SYLVA Residences | Website Design 저장" [ref=f3e324] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - SYLVA Residences | Website Design" [ref=f3e328] [cursor=pointer]:
+                          - /url: /gallery/258239081/SYLVA-Residences-Website-Design?tracking_source=search_projects|webdesign&l=7
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - SYLVA Residences | Website Design" [ref=f3e329] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/258239081/SYLVA-Residences-Website-Design?tracking_source=search_projects%7Cwebdesign
+                                - text: SYLVA Residences | Website Design
+                              - generic:
+                                - generic [aria-hidden]: "364"
+                                - generic: SYLVA Residences | Website Design에 대해 364개 평가
+                                - generic [aria-hidden]: 4.9천
+                                - generic: SYLVA Residences | Website Design에 대해 조회수 4,892회
+                            - button "여러 소유자" [ref=f3e334] [cursor=pointer]
+                - article [ref=f3e335]:
+                  - generic "Luxury Fashion E-Commerce | Website Design | UI/UX" [ref=f3e338]:
+                    - generic [ref=f3e339]:
+                      - generic [ref=f3e340]:
+                        - generic [ref=f3e341]:
+                          - generic:
+                            - img "Luxury Fashion E-Commerce | Website Design | UI/UX"
+                          - button "무드보드에 추가 - Luxury Fashion E-Commerce | Website Design | UI/UX 저장" [ref=f3e345] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Luxury Fashion E-Commerce | Website Design | UI/UX" [ref=f3e349] [cursor=pointer]:
+                          - /url: /gallery/257878945/Luxury-Fashion-E-Commerce-Website-Design-UIUX?tracking_source=search_projects|webdesign&l=8
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Luxury Fashion E-Commerce | Website Design | UI/UX" [ref=f3e350] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/257878945/Luxury-Fashion-E-Commerce-Website-Design-UIUX?tracking_source=search_projects%7Cwebdesign
+                                - text: Luxury Fashion E-Commerce | Website Desi...
+                              - generic:
+                                - generic [aria-hidden]: "379"
+                                - generic: Luxury Fashion E-Commerce | Website Design | UI/UX에 대해 379개 평가
+                                - generic [aria-hidden]: 3.4천
+                                - generic: Luxury Fashion E-Commerce | Website Design | UI/UX에 대해 조회수 3,379회
+                            - generic [ref=f3e352]:
+                              - link "Valeriya Vishnya" [ref=f3e356] [cursor=pointer]:
+                                - /url: https://www.behance.net/17ddb281?tracking_source=search_projects%7Cwebdesign
+                              - button "Pro 멤버십 배지. Behance PRO에 대해 자세히 알아보세요." [ref=f3e360]: Pro
+                - article [ref=f3e361]:
+                  - generic "FASORI.HU // webdesign" [ref=f3e364]:
+                    - generic [ref=f3e365]:
+                      - generic [ref=f3e366]:
+                        - generic [ref=f3e367]:
+                          - generic:
+                            - img "FASORI.HU // webdesign"
+                          - button "무드보드에 추가 - FASORI.HU // webdesign 저장" [ref=f3e371] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - FASORI.HU // webdesign" [ref=f3e375] [cursor=pointer]:
+                          - /url: /gallery/258141497/FASORIHU-webdesign?tracking_source=search_projects|webdesign&l=9
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - FASORI.HU // webdesign" [ref=f3e376] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/258141497/FASORIHU-webdesign?tracking_source=search_projects%7Cwebdesign
+                                - text: FASORI.HU // webdesign
+                              - generic:
+                                - generic [aria-hidden]: "2"
+                                - generic: FASORI.HU // webdesign에 대해 2개 평가
+                                - generic [aria-hidden]: "14"
+                                - generic: FASORI.HU // webdesign에 대해 조회수 14회
+                            - link "György Janka" [ref=f3e382] [cursor=pointer]:
+                              - /url: https://www.behance.net/gyorgyjanka?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e383]:
+                  - generic "Interior design studio website design" [ref=f3e386]:
+                    - generic [ref=f3e387]:
+                      - generic [ref=f3e388]:
+                        - generic [ref=f3e389]:
+                          - generic:
+                            - img "Interior design studio website design"
+                          - button "무드보드에 추가 - Interior design studio website design 저장" [ref=f3e393] [cursor=pointer]: 저장
+                          - generic [ref=f3e396]: 홍보됨
+                        - link "프로젝트로의 링크 - Interior design studio website design" [ref=f3e400] [cursor=pointer]:
+                          - /url: /gallery/259378197/Interior-design-studio-website-design?tracking_source=search_projects|webdesign&l=10&bid=341661
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Interior design studio website design" [ref=f3e401] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259378197/Interior-design-studio-website-design?tracking_source=search_projects%7Cwebdesign
+                                - text: Interior design studio website design
+                              - generic:
+                                - generic [aria-hidden]: "3"
+                                - generic: Interior design studio website design에 대해 3개 평가
+                                - generic [aria-hidden]: "18"
+                                - generic: Interior design studio website design에 대해 조회수 18회
+                            - generic [ref=f3e403]:
+                              - link "Lika Erche" [ref=f3e407] [cursor=pointer]:
+                                - /url: https://www.behance.net/likaprim?tracking_source=search_projects%7Cwebdesign
+                              - button "Pro 멤버십 배지. Behance PRO에 대해 자세히 알아보세요." [ref=f3e411]: Pro
+                - article [ref=f3e412]:
+                  - generic "The Ural Industrial Biennial of Contemporary Art" [ref=f3e415]:
+                    - generic [ref=f3e416]:
+                      - generic [ref=f3e417]:
+                        - generic [ref=f3e418]:
+                          - generic:
+                            - img "The Ural Industrial Biennial of Contemporary Art"
+                          - button "무드보드에 추가 - The Ural Industrial Biennial of Contemporary Art 저장" [ref=f3e422] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - The Ural Industrial Biennial of Contemporary Art" [ref=f3e426] [cursor=pointer]:
+                          - /url: /gallery/240628251/The-Ural-Industrial-Biennial-of-Contemporary-Art?tracking_source=search_projects|webdesign&l=11
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - The Ural Industrial Biennial of Contemporary Art" [ref=f3e427] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/240628251/The-Ural-Industrial-Biennial-of-Contemporary-Art?tracking_source=search_projects%7Cwebdesign
+                                - text: The Ural Industrial Biennial of Contempo...
+                              - generic:
+                                - generic [aria-hidden]: "22"
+                                - generic: The Ural Industrial Biennial of Contemporary Art에 대해 22개 평가
+                                - generic [aria-hidden]: "212"
+                                - generic: The Ural Industrial Biennial of Contemporary Art에 대해 조회수 212회
+                            - button "여러 소유자" [ref=f3e432] [cursor=pointer]
+                - article [ref=f3e433]:
+                  - generic "Лендинг для мероприятий | Landing page design" [ref=f3e436]:
+                    - generic [ref=f3e437]:
+                      - generic [ref=f3e438]:
+                        - generic [ref=f3e439]:
+                          - generic:
+                            - img "Лендинг для мероприятий | Landing page design"
+                          - button "무드보드에 추가 - Лендинг для мероприятий | Landing page design 저장" [ref=f3e443] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Лендинг для мероприятий | Landing page design" [ref=f3e447] [cursor=pointer]:
+                          - /url: /gallery/259067573/lending-dlja-meroprijatij-Landing-page-design?tracking_source=search_projects|webdesign&l=12
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Лендинг для мероприятий | Landing page design" [ref=f3e448] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259067573/lending-dlja-meroprijatij-Landing-page-design?tracking_source=search_projects%7Cwebdesign
+                                - text: Лендинг для мероприятий | Landing page d...
+                              - generic:
+                                - generic [aria-hidden]: "225"
+                                - generic: Лендинг для мероприятий | Landing page design에 대해 225개 평가
+                                - generic [aria-hidden]: "421"
+                                - generic: Лендинг для мероприятий | Landing page design에 대해 조회수 421회
+                            - link "Кристина Ефимова" [ref=f3e454] [cursor=pointer]:
+                              - /url: https://www.behance.net/kristina_efimova?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e455]:
+                  - generic "Studio 6 | Contemporary Photography Gallery Website" [ref=f3e458]:
+                    - generic [ref=f3e459]:
+                      - generic [ref=f3e460]:
+                        - generic [ref=f3e461]:
+                          - generic:
+                            - img "Studio 6 | Contemporary Photography Gallery Website"
+                          - button "무드보드에 추가 - Studio 6 | Contemporary Photography Gallery Website 저장" [ref=f3e465] [cursor=pointer]: 저장
+                        - generic [ref=f3e468]:
+                          - group "다음에서 추천됨" [ref=f3e470]:
+                            - link "UI/UX" [ref=f3e472] [cursor=pointer]:
+                              - /url: https://www.behance.net/galleries/ui-ux/ui-ux
+                              - img "UI/UX" [ref=f3e473]
+                          - link "프로젝트로의 링크 - Studio 6 | Contemporary Photography Gallery Website" [ref=f3e474] [cursor=pointer]:
+                            - /url: /gallery/253988735/Studio-6-Contemporary-Photography-Gallery-Website?tracking_source=search_projects|webdesign&l=13
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Studio 6 | Contemporary Photography Gallery Website" [ref=f3e475] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/253988735/Studio-6-Contemporary-Photography-Gallery-Website?tracking_source=search_projects%7Cwebdesign
+                                - text: Studio 6 | Contemporary Photography Gall...
+                              - generic:
+                                - generic [aria-hidden]: "415"
+                                - generic: Studio 6 | Contemporary Photography Gallery Website에 대해 415개 평가
+                                - generic [aria-hidden]: 7.8천
+                                - generic: Studio 6 | Contemporary Photography Gallery Website에 대해 조회수 7,766회
+                            - link "Yuliia Lutsenko" [ref=f3e481] [cursor=pointer]:
+                              - /url: https://www.behance.net/juliaviento?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e482]:
+                  - generic "Sityo" [ref=f3e485]:
+                    - generic [ref=f3e486]:
+                      - generic [ref=f3e487]:
+                        - generic [ref=f3e488]:
+                          - generic:
+                            - img "Sityo"
+                          - button "무드보드에 추가 - Sityo 저장" [ref=f3e492] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Sityo" [ref=f3e496] [cursor=pointer]:
+                          - /url: /gallery/247703951/Sityo?tracking_source=search_projects|webdesign&l=14
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Sityo" [ref=f3e497] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/247703951/Sityo?tracking_source=search_projects%7Cwebdesign
+                                - text: Sityo
+                              - generic:
+                                - generic [aria-hidden]: "354"
+                                - generic: Sityo에 대해 354개 평가
+                                - generic [aria-hidden]: 1.5천
+                                - generic: Sityo에 대해 조회수 1,490회
+                            - button "여러 소유자" [ref=f3e502] [cursor=pointer]
+                - article [ref=f3e503]:
+                  - generic "PHIL STUDIO" [ref=f3e506]:
+                    - generic [ref=f3e507]:
+                      - generic [ref=f3e508]:
+                        - generic [ref=f3e509]:
+                          - generic:
+                            - img "PHIL STUDIO"
+                          - button "무드보드에 추가 - PHIL STUDIO 저장" [ref=f3e513] [cursor=pointer]: 저장
+                          - generic [ref=f3e516]: 홍보됨
+                        - link "프로젝트로의 링크 - PHIL STUDIO" [ref=f3e520] [cursor=pointer]:
+                          - /url: /gallery/214665537/PHIL-STUDIO?tracking_source=search_projects|webdesign&l=15&bid=339935
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - PHIL STUDIO" [ref=f3e521] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/214665537/PHIL-STUDIO?tracking_source=search_projects%7Cwebdesign
+                                - text: PHIL STUDIO
+                              - generic:
+                                - generic [aria-hidden]: "29"
+                                - generic: PHIL STUDIO에 대해 29개 평가
+                                - generic [aria-hidden]: "263"
+                                - generic: PHIL STUDIO에 대해 조회수 263회
+                            - link "Phil Studio" [ref=f3e527] [cursor=pointer]:
+                              - /url: https://www.behance.net/phil-studio?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e528]:
+                  - generic "Dan Reynolds — Artist Website Design" [ref=f3e531]:
+                    - generic [ref=f3e532]:
+                      - generic [ref=f3e533]:
+                        - generic [ref=f3e534]:
+                          - generic:
+                            - img "Dan Reynolds — Artist Website Design"
+                          - button "무드보드에 추가 - Dan Reynolds — Artist Website Design 저장" [ref=f3e538] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Dan Reynolds — Artist Website Design" [ref=f3e542] [cursor=pointer]:
+                          - /url: /gallery/257278165/Dan-Reynolds-Artist-Website-Design?tracking_source=search_projects|webdesign&l=16
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Dan Reynolds — Artist Website Design" [ref=f3e543] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/257278165/Dan-Reynolds-Artist-Website-Design?tracking_source=search_projects%7Cwebdesign
+                                - text: Dan Reynolds — Artist Website Design
+                              - generic:
+                                - generic [aria-hidden]: "53"
+                                - generic: Dan Reynolds — Artist Website Design에 대해 53개 평가
+                                - generic [aria-hidden]: "557"
+                                - generic: Dan Reynolds — Artist Website Design에 대해 조회수 557회
+                            - link "Artem Brizh" [ref=f3e549] [cursor=pointer]:
+                              - /url: https://www.behance.net/andreynoir?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e550]:
+                  - generic "Сайт для онлайн-журнала | Landing page magazine" [ref=f3e553]:
+                    - generic [ref=f3e554]:
+                      - generic [ref=f3e555]:
+                        - generic [ref=f3e556]:
+                          - generic:
+                            - img "Сайт для онлайн-журнала | Landing page magazine"
+                          - button "무드보드에 추가 - Сайт для онлайн-журнала | Landing page magazine 저장" [ref=f3e560] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Сайт для онлайн-журнала | Landing page magazine" [ref=f3e564] [cursor=pointer]:
+                          - /url: /gallery/258464681/sajt-dlja-onlajn-zhurnala-Landing-page-magazine?tracking_source=search_projects|webdesign&l=17
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Сайт для онлайн-журнала | Landing page magazine" [ref=f3e565] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/258464681/sajt-dlja-onlajn-zhurnala-Landing-page-magazine?tracking_source=search_projects%7Cwebdesign
+                                - text: Сайт для онлайн-журнала | Landing page m...
+                              - generic:
+                                - generic [aria-hidden]: "115"
+                                - generic: Сайт для онлайн-журнала | Landing page magazine에 대해 115개 평가
+                                - generic [aria-hidden]: "327"
+                                - generic: Сайт для онлайн-журнала | Landing page magazine에 대해 조회수 327회
+                            - link "Кристина Домрачева" [ref=f3e571] [cursor=pointer]:
+                              - /url: https://www.behance.net/kris_armod?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e572]:
+                  - generic "Galea | Wind Energy Website & UI/UX Design" [ref=f3e575]:
+                    - generic [ref=f3e576]:
+                      - generic [ref=f3e577]:
+                        - generic [ref=f3e578]:
+                          - generic:
+                            - img "Galea | Wind Energy Website & UI/UX Design"
+                          - button "무드보드에 추가 - Galea | Wind Energy Website & UI/UX Design 저장" [ref=f3e582] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Galea | Wind Energy Website & UI/UX Design" [ref=f3e586] [cursor=pointer]:
+                          - /url: /gallery/259093855/Galea-Wind-Energy-Website-UIUX-Design?tracking_source=search_projects|webdesign&l=18
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Galea | Wind Energy Website & UI/UX Design" [ref=f3e587] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259093855/Galea-Wind-Energy-Website-UIUX-Design?tracking_source=search_projects%7Cwebdesign
+                                - text: Galea | Wind Energy Website & UI/UX Design
+                              - generic:
+                                - generic [aria-hidden]: "115"
+                                - generic: Galea | Wind Energy Website & UI/UX Design에 대해 115개 평가
+                                - generic [aria-hidden]: "709"
+                                - generic: Galea | Wind Energy Website & UI/UX Design에 대해 조회수 709회
+                            - link "Felipe Tardiolli" [ref=f3e593] [cursor=pointer]:
+                              - /url: https://www.behance.net/tardiollidesign?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e594]:
+                  - generic "Yoga & Pilates Studio — Website Concept · UX/UI Design" [ref=f3e597]:
+                    - generic [ref=f3e598]:
+                      - generic [ref=f3e599]:
+                        - generic [ref=f3e600]:
+                          - generic:
+                            - img "Yoga & Pilates Studio — Website Concept · UX/UI Design"
+                          - button "무드보드에 추가 - Yoga & Pilates Studio — Website Concept · UX/UI Design 저장" [ref=f3e604] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Yoga & Pilates Studio — Website Concept · UX/UI Design" [ref=f3e608] [cursor=pointer]:
+                          - /url: /gallery/256081811/Yoga-Pilates-Studio-Website-Concept-UXUI-Design?tracking_source=search_projects|webdesign&l=19
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Yoga & Pilates Studio — Website Concept · UX/UI Design" [ref=f3e609] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/256081811/Yoga-Pilates-Studio-Website-Concept-UXUI-Design?tracking_source=search_projects%7Cwebdesign
+                                - text: Yoga & Pilates Studio — Website Concept ...
+                              - generic:
+                                - generic [aria-hidden]: "262"
+                                - generic: Yoga & Pilates Studio — Website Concept · UX/UI Design에 대해 262개 평가
+                                - generic [aria-hidden]: 1.2천
+                                - generic: Yoga & Pilates Studio — Website Concept · UX/UI Design에 대해 조회수 1,226회
+                            - link "Alena | Web Designer" [ref=f3e615] [cursor=pointer]:
+                              - /url: https://www.behance.net/alen_To?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e616]:
+                  - generic "Calmo website concept for an interior brand" [ref=f3e619]:
+                    - generic [ref=f3e620]:
+                      - generic [ref=f3e621]:
+                        - generic [ref=f3e622]:
+                          - generic:
+                            - img "Calmo website concept for an interior brand"
+                          - button "무드보드에 추가 - Calmo website concept for an interior brand 저장" [ref=f3e626] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Calmo website concept for an interior brand" [ref=f3e630] [cursor=pointer]:
+                          - /url: /gallery/246654203/Calmo-website-concept-for-an-interior-brand?tracking_source=search_projects|webdesign&l=20
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Calmo website concept for an interior brand" [ref=f3e631] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/246654203/Calmo-website-concept-for-an-interior-brand?tracking_source=search_projects%7Cwebdesign
+                                - text: Calmo website concept for an interior br...
+                              - generic:
+                                - generic [aria-hidden]: "152"
+                                - generic: Calmo website concept for an interior brand에 대해 152개 평가
+                                - generic [aria-hidden]: "356"
+                                - generic: Calmo website concept for an interior brand에 대해 조회수 356회
+                            - link "Оля Тарасова" [ref=f3e637] [cursor=pointer]:
+                              - /url: https://www.behance.net/1c644c32?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e638]:
+                  - generic "Coffesso | Coffee brand corporate site" [ref=f3e641]:
+                    - generic [ref=f3e642]:
+                      - generic [ref=f3e643]:
+                        - generic [ref=f3e644]:
+                          - generic:
+                            - img "Coffesso | Coffee brand corporate site"
+                          - button "무드보드에 추가 - Coffesso | Coffee brand corporate site 저장" [ref=f3e648] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Coffesso | Coffee brand corporate site" [ref=f3e652] [cursor=pointer]:
+                          - /url: /gallery/257991437/Coffesso-Coffee-brand-corporate-site?tracking_source=search_projects|webdesign&l=21
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Coffesso | Coffee brand corporate site" [ref=f3e653] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/257991437/Coffesso-Coffee-brand-corporate-site?tracking_source=search_projects%7Cwebdesign
+                                - text: Coffesso | Coffee brand corporate site
+                              - generic:
+                                - generic [aria-hidden]: "96"
+                                - generic: Coffesso | Coffee brand corporate site에 대해 96개 평가
+                                - generic [aria-hidden]: "376"
+                                - generic: Coffesso | Coffee brand corporate site에 대해 조회수 376회
+                            - link "Igor Troshin" [ref=f3e659] [cursor=pointer]:
+                              - /url: https://www.behance.net/troshify?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e660]:
+                  - generic "UnitLab – Digital Agency Website" [ref=f3e663]:
+                    - generic [ref=f3e664]:
+                      - generic [ref=f3e665]:
+                        - generic [ref=f3e666]:
+                          - generic:
+                            - img "UnitLab – Digital Agency Website"
+                          - button "무드보드에 추가 - UnitLab – Digital Agency Website 저장" [ref=f3e670] [cursor=pointer]: 저장
+                        - generic [ref=f3e673]:
+                          - group "다음에서 추천됨" [ref=f3e675]:
+                            - link "UI/UX" [ref=f3e677] [cursor=pointer]:
+                              - /url: https://www.behance.net/galleries/ui-ux/ui-ux
+                              - img "UI/UX" [ref=f3e678]
+                          - link "프로젝트로의 링크 - UnitLab – Digital Agency Website" [ref=f3e679] [cursor=pointer]:
+                            - /url: /gallery/222415311/UnitLab-Digital-Agency-Website?tracking_source=search_projects|webdesign&l=22
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - UnitLab – Digital Agency Website" [ref=f3e680] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/222415311/UnitLab-Digital-Agency-Website?tracking_source=search_projects%7Cwebdesign
+                                - text: UnitLab – Digital Agency Website
+                              - generic:
+                                - generic [aria-hidden]: 2천
+                                - generic: UnitLab – Digital Agency Website에 대해 1,973개 평가
+                                - generic [aria-hidden]: 2.2만
+                                - generic: UnitLab – Digital Agency Website에 대해 조회수 22,038회
+                            - link "Anastasiya Shemet" [ref=f3e686] [cursor=pointer]:
+                              - /url: https://www.behance.net/shemetnas?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e687]:
+                  - generic "Дизайн лендинга для SaaS и агротех продукта" [ref=f3e690]:
+                    - generic [ref=f3e691]:
+                      - generic [ref=f3e692]:
+                        - generic [ref=f3e693]:
+                          - generic:
+                            - img "Дизайн лендинга для SaaS и агротех продукта"
+                          - button "무드보드에 추가 - Дизайн лендинга для SaaS и агротех продукта 저장" [ref=f3e697] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Дизайн лендинга для SaaS и агротех продукта" [ref=f3e701] [cursor=pointer]:
+                          - /url: /gallery/250752589/dizajn-lendinga-dlja-SaaS-i-agroteh-produkta?tracking_source=search_projects|webdesign&l=23
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Дизайн лендинга для SaaS и агротех продукта" [ref=f3e702] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/250752589/dizajn-lendinga-dlja-SaaS-i-agroteh-produkta?tracking_source=search_projects%7Cwebdesign
+                                - text: Дизайн лендинга для SaaS и агротех проду...
+                              - generic:
+                                - generic [aria-hidden]: "585"
+                                - generic: Дизайн лендинга для SaaS и агротех продукта에 대해 585개 평가
+                                - generic [aria-hidden]: 2.3천
+                                - generic: Дизайн лендинга для SaaS и агротех продукта에 대해 조회수 2,279회
+                            - link "Dmitry B." [ref=f3e708] [cursor=pointer]:
+                              - /url: https://www.behance.net/barkallow?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e709]:
+                  - generic "Лендинг для электромонтажной компании" [ref=f3e712]:
+                    - generic [ref=f3e713]:
+                      - generic [ref=f3e714]:
+                        - generic [ref=f3e715]:
+                          - generic:
+                            - img "Лендинг для электромонтажной компании"
+                          - button "무드보드에 추가 - Лендинг для электромонтажной компании 저장" [ref=f3e719] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Лендинг для электромонтажной компании" [ref=f3e723] [cursor=pointer]:
+                          - /url: /gallery/259238455/lending-dlja-elektromontazhnoj-kompanii?tracking_source=search_projects|webdesign&l=24
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Лендинг для электромонтажной компании" [ref=f3e724] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259238455/lending-dlja-elektromontazhnoj-kompanii?tracking_source=search_projects%7Cwebdesign
+                                - text: Лендинг для электромонтажной компании
+                              - generic:
+                                - generic [aria-hidden]: "80"
+                                - generic: Лендинг для электромонтажной компании에 대해 80개 평가
+                                - generic [aria-hidden]: "117"
+                                - generic: Лендинг для электромонтажной компании에 대해 조회수 117회
+                            - link "Ольга Ник" [ref=f3e730] [cursor=pointer]:
+                              - /url: https://www.behance.net/olgashanik?tracking_source=search_projects%7Cwebdesign
+                - article [ref=f3e731]:
+                  - region "더욱 풍부한 Adobe Stock" [ref=f3e733]:
+                    - generic [ref=f3e734]:
+                      - generic [ref=f3e735]: 더욱 풍부한 Adobe Stock
+                      - generic [ref=f3e736]: 라이선스 전에 편집 — 9억 개 이상의 자산을 검색하고 AI Studio로 편집하세요
+                      - link "Stock에서 더 많은 항목 탐색" [ref=f3e737] [cursor=pointer]:
+                        - /url: https://stock.adobe.com/kr/search?k=webdesign&promoid=J7XBWPPS&mv=other&as_channel=adobe_com&as_campclass=brand&as_campaign=srp-raill&as_source=behance_net&as_camptype=acquisition&as_audience=users&as_content=explore-more-adobe-stock
+                    - generic [ref=f3e745]:
+                      - button "항목을 왼쪽으로 슬라이드" [ref=f3e746] [cursor=pointer]
+                      - list [ref=f3e750]:
+                        - listitem [ref=f3e751]:
+                          - 'link "Adobe Stock에서 이미지 보기: Multi Device Website & App Presentation" [ref=f3e753] [cursor=pointer]':
+                            - /url: https://stock.adobe.com/kr/2204660175?as_channel=adobe_com&as_campclass=brand&as_campaign=srp-raill&as_source=behance_net&as_camptype=acquisition&as_audience=users&as_content=thumbnail-click&promoid=J7XBWPPS&mv=other
+                            - img "Multi Device Website & App Presentation" [ref=f3e754]
+                            - generic [ref=f3e755]:
+                              - generic [ref=f3e756]: Multi Device Website & App Presentation
+                              - generic [ref=f3e757]: VIKIYO
+                        - listitem [ref=f3e763]:
+                          - 'link "Adobe Stock에서 이미지 보기: Mockup design webdesign" [ref=f3e765] [cursor=pointer]':
+                            - /url: https://stock.adobe.com/kr/577208550?as_channel=adobe_com&as_campclass=brand&as_campaign=srp-raill&as_source=behance_net&as_camptype=acquisition&as_audience=users&as_content=thumbnail-click&promoid=J7XBWPPS&mv=other
+                            - img "Mockup design webdesign" [ref=f3e766]
+                            - generic [ref=f3e767]:
+                              - generic [ref=f3e768]: Mockup design webdesign
+                              - generic [ref=f3e769]: Julien Eichinger
+                        - listitem [ref=f3e775]:
+                          - 'link "Adobe Stock에서 이미지 보기: Developing programmer Development Website design and coding technologies working in software company office" [ref=f3e777] [cursor=pointer]':
+                            - /url: https://stock.adobe.com/kr/271171318?as_channel=adobe_com&as_campclass=brand&as_campaign=srp-raill&as_source=behance_net&as_camptype=acquisition&as_audience=users&as_content=thumbnail-click&promoid=J7XBWPPS&mv=other
+                            - img "Developing programmer Development Website design and coding technologies working in software company office" [ref=f3e778]
+                            - generic [ref=f3e779]:
+                              - generic [ref=f3e780]: Developing programmer Development Website design and coding technologies working in software company office
+                              - generic [ref=f3e781]: joyfotoliakid
+                        - listitem [ref=f3e787]:
+                          - 'link "Adobe Stock에서 이미지 보기: Web Design / Office / Wall / Symbol" [ref=f3e789] [cursor=pointer]':
+                            - /url: https://stock.adobe.com/kr/139943857?as_channel=adobe_com&as_campclass=brand&as_campaign=srp-raill&as_source=behance_net&as_camptype=acquisition&as_audience=users&as_content=thumbnail-click&promoid=J7XBWPPS&mv=other
+                            - img "Web Design / Office / Wall / Symbol" [ref=f3e790]
+                            - generic [ref=f3e791]:
+                              - generic [ref=f3e792]: Web Design / Office / Wall / Symbol
+                              - generic [ref=f3e793]: Coloures-Pic
+                        - listitem [ref=f3e799]:
+                          - 'link "Adobe Stock에서 이미지 보기: devices responsive on workspace architect website design" [ref=f3e801] [cursor=pointer]':
+                            - /url: https://stock.adobe.com/kr/220228271?as_channel=adobe_com&as_campclass=brand&as_campaign=srp-raill&as_source=behance_net&as_camptype=acquisition&as_audience=users&as_content=thumbnail-click&promoid=J7XBWPPS&mv=other
+                            - img "devices responsive on workspace architect website design" [ref=f3e802]
+                            - generic [ref=f3e803]:
+                              - generic [ref=f3e804]: devices responsive on workspace architect website design
+                              - generic [ref=f3e805]: Mclittle
+                        - listitem [ref=f3e811]:
+                          - 'link "Adobe Stock에서 이미지 보기: Minimalist white paper texture background, clean off-white parchment surface, subtle grainy fiber material for elegant stationery and web design" [ref=f3e813] [cursor=pointer]':
+                            - /url: https://stock.adobe.com/kr/2087387940?as_channel=adobe_com&as_campclass=brand&as_campaign=srp-raill&as_source=behance_net&as_camptype=acquisition&as_audience=users&as_content=thumbnail-click&promoid=J7XBWPPS&mv=other
+                            - img "Minimalist white paper texture background, clean off-white parchment surface, subtle grainy fiber material for elegant stationery and web design" [ref=f3e814]
+                            - generic [ref=f3e815]:
+                              - generic [ref=f3e816]: Minimalist white paper texture background, clean off-white parchment surface, subtle grainy fiber material for elegant stationery and web design
+                              - generic [ref=f3e817]: MstSumaiya
+              - generic [ref=f3e825]:
+                - heading "더 많은 프로젝트를 보려면 로그인 또는 등록" [level=3] [ref=f3e828]
+                - generic [ref=f3e829]:
+                  - main [ref=f3e833]:
+                    - generic [ref=f3e834]:
+                      - list [ref=f3e836]:
+                        - listitem [ref=f3e837]:
+                          - button [ref=f3e838]
+                        - listitem [ref=f3e839]:
+                          - button [ref=f3e840]
+                        - listitem [ref=f3e841]:
+                          - button [ref=f3e842]
+                      - generic [ref=f3e843]: 또는
+                      - generic [ref=f3e847]:
+                        - heading "이메일로 계속하기" [level=3] [ref=f3e849]
+                        - generic [ref=f3e850]:
+                          - generic [ref=f3e851]:
+                            - generic [ref=f3e852]: 이메일 주소
+                            - textbox "이메일 주소" [ref=f3e853]
+                          - button "계속" [ref=f3e855] [cursor=pointer]
+                  - iframe [aria-hidden] [ref=f3e856]
+      - contentinfo "기본" [ref=f3e857]:
+        - generic [ref=f3e858]:
+          - link "메인 콘텐츠로 이동" [ref=f3e859] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - button "Behance 추가 정보" [ref=f3e863] [cursor=pointer]
+          - 'button "현재 선택된 언어: 한국어" [ref=f3e867] [cursor=pointer]':
+            - generic [ref=f3e872]: 한국어
+          - list [ref=f3e874]:
+            - listitem [ref=f3e875] [cursor=pointer]:
+              - link [ref=f3e876]:
+                - /url: /pro?tracking_source=footer_pro_marketing_page_search_projects
+                - paragraph [ref=f3e877]: Behance Pro 사용해 보기
+          - list [ref=f3e879]:
+            - listitem [ref=f3e880]:
+              - link [ref=f3e881] [cursor=pointer]:
+                - /url: https://www.adobe.com/legal/terms.html
+                - paragraph [ref=f3e882]: 사용약관
+            - listitem [ref=f3e883]:
+              - link [ref=f3e884] [cursor=pointer]:
+                - /url: https://www.adobe.com/privacy.html
+                - paragraph [ref=f3e885]: 개인정보
+            - listitem [ref=f3e886]:
+              - link [ref=f3e887] [cursor=pointer]:
+                - /url: /misc/community?tracking_source=footer_infinity_search_projects
+                - paragraph [ref=f3e888]: 커뮤니티
+            - listitem [ref=f3e889]:
+              - link [ref=f3e890] [cursor=pointer]:
+                - /url: https://help.behance.net/
+                - paragraph [ref=f3e891]: 도움말
+            - listitem [ref=f3e892]:
+              - button "쿠키 환경 설정" [ref=f3e893] [cursor=pointer]
+            - listitem [ref=f3e894]:
+              - link [ref=f3e895] [cursor=pointer]:
+                - /url: https://www.adobe.com/privacy/us-rights.html
+                - paragraph [ref=f3e896]: 내 개인 정보를 판매하거나 공유하지 말 것
+          - generic [ref=f3e897]:
+            - link "adobe.com으로 이동" [ref=f3e900] [cursor=pointer]:
+              - /url: https://www.adobe.com?promoid=RYGDMYVW
+            - generic:
+              - generic:
+                - button "Adobe 옵션 열기":
+                  - generic [ref=f3e912] [cursor=pointer]
+      - contentinfo "기본" [ref=f3e913]:
+        - generic [ref=f3e916]:
+          - generic [ref=f3e917]:
+            - strong [ref=f3e918]: "지금 Behance Pro로 업그레이드:"
+            - text: 크리에이티브 경력을 쌓는 데 도움이 되는 고급 분석, 맞춤형 포트폴리오 웹 사이트 외 다수의 기능을 이용하세요.
+          - button "지금 구매" [ref=f3e919] [cursor=pointer]
+        - generic [ref=f3e922]:
+          - link "메인 콘텐츠로 이동" [ref=f3e923] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - generic [ref=f3e924]:
+            - link "Behance" [ref=f3e926] [cursor=pointer]:
+              - /url: /
+              - img "Behance" [ref=f3e927]
+            - generic [ref=f3e930]:
+              - generic [ref=f3e931]:
+                - heading "크리에이티브를 위한 서비스" [level=2] [ref=f3e932]
+                - list [ref=f3e934]:
+                  - listitem [ref=f3e935]:
+                    - link [ref=f3e936] [cursor=pointer]:
+                      - /url: /pro?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e937]: Behance Pro 사용해 보기
+                  - listitem [ref=f3e938]:
+                    - link [ref=f3e939] [cursor=pointer]:
+                      - /url: /galleries?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e940]: 영감 찾기
+                  - listitem [ref=f3e941]:
+                    - link [ref=f3e942] [cursor=pointer]:
+                      - /url: /updates/get-hired-on-behance?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e943]: 신규 채용
+                  - listitem [ref=f3e944]:
+                    - link [ref=f3e945] [cursor=pointer]:
+                      - /url: /updates/behance-assets?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e946]: 크리에이티브 자산 판매
+                  - listitem [ref=f3e947]:
+                    - link [ref=f3e948] [cursor=pointer]:
+                      - /url: /updates/get-hired-on-behance-with-services?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e949]: 프리랜스 서비스 판매
+              - generic [ref=f3e950]:
+                - heading "인재 찾기" [level=2] [ref=f3e951]
+                - list [ref=f3e953]:
+                  - listitem [ref=f3e954]:
+                    - link [ref=f3e955] [cursor=pointer]:
+                      - /url: /joblist?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e956]: 채용 공고
+                  - listitem [ref=f3e957]:
+                    - link [ref=f3e958] [cursor=pointer]:
+                      - /url: /hire/graphic-designers?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e959]: 그래픽 디자이너
+                  - listitem [ref=f3e960]:
+                    - link [ref=f3e961] [cursor=pointer]:
+                      - /url: /hire/photographers?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e962]: 포토그래퍼
+                  - listitem [ref=f3e963]:
+                    - link [ref=f3e964] [cursor=pointer]:
+                      - /url: /hire/video-editors?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e965]: 비디오 편집자
+                  - listitem [ref=f3e966]:
+                    - link [ref=f3e967] [cursor=pointer]:
+                      - /url: /hire/web-designers?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e968]: 웹 디자이너
+                  - listitem [ref=f3e969]:
+                    - link [ref=f3e970] [cursor=pointer]:
+                      - /url: /hire/illustrators?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e971]: 일러스트레이터
+              - generic [ref=f3e972]:
+                - heading "Behance" [level=2] [ref=f3e973]
+                - list [ref=f3e975]:
+                  - listitem [ref=f3e976]:
+                    - link [ref=f3e977] [cursor=pointer]:
+                      - /url: /about?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e978]: Behance 정보
+                  - listitem [ref=f3e979]:
+                    - link [ref=f3e980] [cursor=pointer]:
+                      - /url: https://portfolio.adobe.com/
+                      - paragraph [ref=f3e981]: Adobe Portfolio
+                  - listitem [ref=f3e982]:
+                    - button "앱 다운로드" [ref=f3e983] [cursor=pointer]
+                  - listitem [ref=f3e984]:
+                    - link [ref=f3e985] [cursor=pointer]:
+                      - /url: /blog?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e986]: 블로그
+                  - listitem [ref=f3e987]:
+                    - link [ref=f3e988] [cursor=pointer]:
+                      - /url: https://www.adobe.com/careers.html
+                      - paragraph [ref=f3e989]: Behance에서의 채용 정보
+                  - listitem [ref=f3e990]:
+                    - link [ref=f3e991] [cursor=pointer]:
+                      - /url: https://help.behance.net/
+                      - paragraph [ref=f3e992]: 도움말 센터
+                  - listitem [ref=f3e993]:
+                    - link [ref=f3e994] [cursor=pointer]:
+                      - /url: https://help.behance.net/hc/en-us/requests/new?ticket_form_id=4164
+                      - paragraph [ref=f3e995]: 문의
+                  - listitem [ref=f3e996]:
+                    - link [ref=f3e997] [cursor=pointer]:
+                      - /url: /tags?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e998]: 인기 검색어
+                  - listitem [ref=f3e999]:
+                    - link [ref=f3e1000] [cursor=pointer]:
+                      - /url: /login?tracking_source=footer_static_search_projects
+                      - paragraph [ref=f3e1001]: 로그인
+              - generic [ref=f3e1002]:
+                - heading "소셜" [level=2] [ref=f3e1003]
+                - list [ref=f3e1005]:
+                  - listitem [ref=f3e1006]:
+                    - link [ref=f3e1007] [cursor=pointer]:
+                      - /url: http://instagram.com/behance
+                      - paragraph [ref=f3e1008]: Instagram
+                  - listitem [ref=f3e1012]:
+                    - link [ref=f3e1013] [cursor=pointer]:
+                      - /url: http://twitter.com/behance
+                      - paragraph [ref=f3e1014]: 트위터
+                  - listitem [ref=f3e1019]:
+                    - link [ref=f3e1020] [cursor=pointer]:
+                      - /url: http://www.pinterest.com/behance
+                      - paragraph [ref=f3e1021]: Pinterest
+                  - listitem [ref=f3e1027]:
+                    - link [ref=f3e1028] [cursor=pointer]:
+                      - /url: http://www.facebook.com/Behance
+                      - paragraph [ref=f3e1029]: Facebook
+                  - listitem [ref=f3e1034]:
+                    - link [ref=f3e1035] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/151575
+                      - paragraph [ref=f3e1036]: LinkedIn
+          - separator [ref=f3e1043]
+          - generic [ref=f3e1044]:
+            - generic [ref=f3e1045]:
+              - link "adobe.com으로 이동 새 탭에서 열기" [ref=f3e1047] [cursor=pointer]:
+                - /url: https://www.adobe.com?promoid=RYGDMYVW
+              - generic [ref=f3e1059]: © 2026 Adobe Inc. All rights reserved.
+            - list [ref=f3e1060]:
+              - listitem [ref=f3e1061]:
+                - 'button "현재 선택된 언어: 한국어" [ref=f3e1064] [cursor=pointer]':
+                  - generic [ref=f3e1069]: 한국어
+              - listitem [ref=f3e1070]:
+                - link [ref=f3e1071] [cursor=pointer]:
+                  - /url: https://www.adobe.com/legal/terms.html
+                  - paragraph [ref=f3e1072]: 사용약관
+              - listitem [ref=f3e1073]:
+                - link [ref=f3e1074] [cursor=pointer]:
+                  - /url: https://www.adobe.com/privacy.html
+                  - paragraph [ref=f3e1075]: 개인정보
+              - listitem [ref=f3e1076]:
+                - link [ref=f3e1077] [cursor=pointer]:
+                  - /url: /misc/community?tracking_source=footer_static_search_projects
+                  - paragraph [ref=f3e1078]: 커뮤니티
+              - listitem [ref=f3e1079]:
+                - button "쿠키 환경 설정" [ref=f3e1080] [cursor=pointer]
+              - listitem [ref=f3e1081]:
+                - link [ref=f3e1082] [cursor=pointer]:
+                  - /url: https://www.adobe.com/privacy/us-rights.html
+                  - paragraph [ref=f3e1083]: 내 개인 정보를 판매하거나 공유하지 말 것

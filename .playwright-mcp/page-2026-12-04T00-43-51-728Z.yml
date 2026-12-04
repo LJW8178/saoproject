@@ -1,0 +1,1924 @@
+- generic [ref=f17e2]:
+  - link [ref=f17e6] [cursor=pointer]:
+    - /url: /sub/inquery_project.asp
+  - generic [ref=f17e9]:
+    - generic [ref=f17e10]:
+      - link "GEWEB":
+        - /url: /main/index.asp
+        - img "GEWEB" [ref=f17e11] [cursor=pointer]
+    - generic [ref=f17e12]:
+      - generic [ref=f17e16]:
+        - textbox [ref=f17e17]
+        - link [ref=f17e19] [cursor=pointer]:
+          - /url: javascript:void(0);
+      - generic [ref=f17e21]:
+        - list [ref=f17e22]:
+          - listitem [ref=f17e23]:
+            - link "AWARDS 안내" [ref=f17e24] [cursor=pointer]:
+              - /url: /sub/about.asp
+          - listitem [ref=f17e25]:
+            - link "2026 선정작품" [ref=f17e26] [cursor=pointer]:
+              - /url: /sub/list.asp
+          - listitem [ref=f17e27]:
+            - link "수상안내" [ref=f17e28] [cursor=pointer]:
+              - /url: /sub/mark.asp
+          - listitem [ref=f17e29]:
+            - link "문의하기" [ref=f17e30] [cursor=pointer]:
+              - /url: /sub/inquery.asp
+          - listitem [ref=f17e31]:
+            - link "심사등록" [ref=f17e32] [cursor=pointer]:
+              - /url: /mypage/business_nsite.asp
+        - generic [ref=f17e33]:
+          - definition [ref=f17e34]:
+            - link "에이전시 통합검색" [ref=f17e35] [cursor=pointer]:
+              - /url: /sub/recommend.asp
+          - definition [ref=f17e36]:
+            - link "에이전시 견적받기" [ref=f17e37] [cursor=pointer]:
+              - /url: /sub/inquery_project.asp
+          - definition [ref=f17e38]:
+            - link "에이전시 순위정보" [ref=f17e39] [cursor=pointer]:
+              - /url: /sub/agency.asp
+      - list [ref=f17e41]:
+        - listitem [ref=f17e42]:
+          - link "로그인" [ref=f17e43] [cursor=pointer]:
+            - /url: /member/login.asp?loc=%2Fsub%2Flist%2Easp%3FRetrieveFlag%3D%26Page%3D1%26str%5FString%3D%253Fdisplayrow%253D60%2526Txt%5Fkey%253Dall%2526Txt%5Fword%253D%2526Txt%5Fagnumber%253D%2526Txt%5Ffgbn%253D5%2526Txt%5Fbcode1%253D%2526Txt%5Fgbflag%253D%2526Txt%5Fbcode2%253D%2526Txt%5Fbcode3%253D%2526Txt%5Fbcode4%253D%2526Txt%5Fbcode5%253D%2526Page%253D%26Txt%5Fword%3D%26Txt%5Ffgbn%3D5%26Txt%5Fbcode1%3D020910001%26Txt%5Fgbflag%3D%26Txt%5Fbcode2%3D%26Txt%5Fbcode3%3D%26Txt%5Fbcode4%3D%26Txt%5Fbcode5%3D%26Txt%5Fagnumber%3D%26str%5Fno%3D
+        - listitem [ref=f17e44]:
+          - text: /
+          - link "회원가입" [ref=f17e45] [cursor=pointer]:
+            - /url: /member/simple_join_1.asp
+  - generic [ref=f17e46]:
+    - generic [ref=f17e47]:
+      - generic [ref=f17e48]:
+        - generic [ref=f17e49]: 연도별 FINALIST
+        - combobox [ref=f17e51] [cursor=pointer]:
+          - option "연도별 선정작" [selected]
+          - option "2025년"
+          - option "2024년"
+          - option "2023년"
+          - option "2022년"
+          - option "2021년"
+          - option "2020년"
+          - option "2019년"
+          - option "2018년"
+          - option "2017년"
+          - option "2016년"
+      - generic [ref=f17e52]:
+        - list [ref=f17e53]:
+          - listitem [ref=f17e54]:
+            - link "GDWEB 선정작" [ref=f17e55] [cursor=pointer]:
+              - /url: /sub/list.asp
+          - listitem [ref=f17e56]:
+            - link "- WEB 부문" [ref=f17e57] [cursor=pointer]:
+              - /url: /sub/list.asp
+          - listitem [ref=f17e58]:
+            - link "- MOBILE 부문" [ref=f17e59] [cursor=pointer]:
+              - /url: /sub/list.asp?Txt_fgbn=7
+        - list [ref=f17e60]:
+          - listitem [ref=f17e61]:
+            - link "심사방법 및 절차" [ref=f17e62] [cursor=pointer]:
+              - /url: /sub/process.asp
+          - listitem [ref=f17e63]:
+            - link "심사위원" [ref=f17e64] [cursor=pointer]:
+              - /url: /sub/judge.asp
+          - listitem [ref=f17e65]:
+            - link "심사등록" [ref=f17e66] [cursor=pointer]:
+              - /url: /mypage/business_nsite.asp
+          - listitem [ref=f17e67]:
+            - link "수상 신청" [ref=f17e68] [cursor=pointer]:
+              - /url: /sub/mark.asp
+        - list [ref=f17e69]:
+          - listitem [ref=f17e70]:
+            - link "에이전시 검색" [ref=f17e71] [cursor=pointer]:
+              - /url: /sub/recommend.asp
+          - listitem [ref=f17e72]:
+            - link "에이전시 순위" [ref=f17e73] [cursor=pointer]:
+              - /url: /sub/agency.asp
+          - listitem [ref=f17e74]:
+            - link "채용뉴스" [ref=f17e75] [cursor=pointer]:
+              - /url: /boad/bd_free/2/egolist.asp?bd=2
+          - listitem [ref=f17e76]:
+            - link "무료이미지" [ref=f17e77] [cursor=pointer]:
+              - /url: /sharing/index.asp
+        - list [ref=f17e78]:
+          - listitem [ref=f17e79]:
+            - link "일본 웹사이트" [ref=f17e80] [cursor=pointer]:
+              - /url: /sub/list.asp?Txt_fgbn=23
+          - listitem [ref=f17e81]:
+            - link "해외 웹사이트" [ref=f17e82] [cursor=pointer]:
+              - /url: /sub/list.asp?Txt_fgbn=6
+        - list [ref=f17e83]:
+          - listitem [ref=f17e84]:
+            - link "GDWEB 이야기" [ref=f17e85] [cursor=pointer]:
+              - /url: /boad/bd_news/1/egoread.asp?bd=5&typ=0&val=0&itm=&txt=&pg=1&seq=976
+      - generic [ref=f17e86]:
+        - paragraph [ref=f17e87]: 문의
+        - paragraph [ref=f17e88]: TEL 031.994.1250
+        - paragraph [ref=f17e89]: contact@gdweb.co.kr
+        - paragraph [ref=f17e90]: 오전 10시 ~ 오후 6시
+    - generic [ref=f17e91]:
+      - generic [ref=f17e92]:
+        - generic [ref=f17e93]:
+          - list [ref=f17e96]:
+            - listitem [ref=f17e97]:
+              - link "전체보기" [ref=f17e98] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e99]:
+              - link "관공서/기관" [ref=f17e100] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e101]:
+              - link "디자인" [ref=f17e102] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e103]:
+              - link "문화/예술" [ref=f17e104] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e105]:
+              - link "영화/공연" [ref=f17e106] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e107]:
+              - link "포털/보털" [ref=f17e108] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e109]:
+              - link "통신" [ref=f17e110] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e111]:
+              - link "소프트웨어/IT서비스" [ref=f17e112] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e113]:
+              - link "게임/취미" [ref=f17e114] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e115]:
+              - link "쇼핑" [ref=f17e116] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e117]:
+              - link "패션" [ref=f17e118] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e119]:
+              - link "생활" [ref=f17e120] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e121]:
+              - link "여성" [ref=f17e122] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e123]:
+              - link "식품" [ref=f17e124] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e125]:
+              - link "자동차" [ref=f17e126] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e127]:
+              - link "건축/건설" [ref=f17e128] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e129]:
+              - link "프로모션" [ref=f17e130] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e131]:
+              - link "레져/여행" [ref=f17e132] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e133]:
+              - link "금융서비스" [ref=f17e134] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e135]:
+              - link "가전/전자" [ref=f17e136] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e137]:
+              - link "교육" [ref=f17e138] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e139]:
+              - link "학교/학원" [ref=f17e140] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e141]:
+              - link "유아/아동" [ref=f17e142] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e143]:
+              - link "건강/의학" [ref=f17e144] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e145]:
+              - link "웹진/정보" [ref=f17e146] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e147]:
+              - link "유통" [ref=f17e148] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e149]:
+              - link "행사" [ref=f17e150] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e151]:
+              - link "기업소개" [ref=f17e152] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e153]:
+              - link "IT/시스템 개발" [ref=f17e154] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e155]:
+              - link "물류/무역" [ref=f17e156] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e157]:
+              - link "과학/첨단" [ref=f17e158] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e159]:
+              - link "단체/협회" [ref=f17e160] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e161]:
+              - link "뷰티" [ref=f17e162] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e163]:
+              - link "엔터테인먼트" [ref=f17e164] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e165]:
+              - link "복지/사회" [ref=f17e166] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e167]:
+              - link "기업채용" [ref=f17e168] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=f17e169]:
+              - link "제조" [ref=f17e170] [cursor=pointer]:
+                - /url: javascript:void(0);
+          - generic [ref=f17e171]:
+            - generic [ref=f17e174] [cursor=pointer]:
+              - text: 타겟층
+              - generic [ref=f17e175]: more
+            - generic [ref=f17e178] [cursor=pointer]:
+              - text: 표현방법
+              - generic [ref=f17e179]: more
+            - generic [ref=f17e182] [cursor=pointer]:
+              - text: 디자인컨셉
+              - generic [ref=f17e183]: more
+            - generic [ref=f17e186] [cursor=pointer]:
+              - text: 컬러별
+              - generic [ref=f17e187]: more
+          - list [ref=f17e190]:
+            - listitem [ref=f17e191]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=273
+                - img [ref=f17e192] [cursor=pointer]
+            - listitem [ref=f17e193]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=619
+                - img [ref=f17e194] [cursor=pointer]
+            - listitem [ref=f17e195]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=15
+                - img [ref=f17e196] [cursor=pointer]
+            - listitem [ref=f17e197]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=218
+                - img [ref=f17e198] [cursor=pointer]
+            - listitem [ref=f17e199]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=89
+                - img [ref=f17e200] [cursor=pointer]
+            - listitem [ref=f17e201]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=287
+                - img [ref=f17e202] [cursor=pointer]
+            - listitem [ref=f17e203]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=440
+                - img [ref=f17e204] [cursor=pointer]
+            - listitem [ref=f17e205]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=48
+                - img [ref=f17e206] [cursor=pointer]
+            - listitem [ref=f17e207]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=69
+                - img [ref=f17e208] [cursor=pointer]
+            - listitem [ref=f17e209]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=100
+                - img [ref=f17e210] [cursor=pointer]
+            - listitem [ref=f17e211]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=663
+                - img [ref=f17e212] [cursor=pointer]
+            - listitem [ref=f17e213]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=210
+                - img [ref=f17e214] [cursor=pointer]
+            - listitem [ref=f17e215]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=223
+                - img [ref=f17e216] [cursor=pointer]
+            - listitem [ref=f17e217]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=87
+                - img [ref=f17e218] [cursor=pointer]
+            - listitem [ref=f17e219]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=816
+                - img [ref=f17e220] [cursor=pointer]
+            - listitem [ref=f17e221]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=23
+                - img [ref=f17e222] [cursor=pointer]
+            - listitem [ref=f17e223]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=235
+                - img [ref=f17e224] [cursor=pointer]
+            - listitem [ref=f17e225]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=71
+                - img [ref=f17e226] [cursor=pointer]
+            - listitem [ref=f17e227]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=119
+                - img [ref=f17e228] [cursor=pointer]
+            - listitem [ref=f17e229]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=724
+                - img [ref=f17e230] [cursor=pointer]
+            - listitem [ref=f17e231]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=37
+                - img [ref=f17e232] [cursor=pointer]
+            - listitem [ref=f17e233]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=553
+                - img [ref=f17e234] [cursor=pointer]
+            - listitem [ref=f17e235]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=127
+                - img [ref=f17e236] [cursor=pointer]
+            - listitem [ref=f17e237]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=123
+                - img [ref=f17e238] [cursor=pointer]
+            - listitem [ref=f17e239]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=113
+                - img [ref=f17e240] [cursor=pointer]
+            - listitem [ref=f17e241]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=696
+                - img [ref=f17e242] [cursor=pointer]
+            - listitem [ref=f17e243]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=321
+                - img [ref=f17e244] [cursor=pointer]
+            - listitem [ref=f17e245]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=742
+                - img [ref=f17e246] [cursor=pointer]
+            - listitem [ref=f17e247]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=63
+                - img [ref=f17e248] [cursor=pointer]
+            - listitem [ref=f17e249]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=104
+                - img [ref=f17e250] [cursor=pointer]
+            - listitem [ref=f17e251]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=648
+                - img [ref=f17e252] [cursor=pointer]
+            - listitem [ref=f17e253]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=35
+                - img [ref=f17e254] [cursor=pointer]
+            - listitem [ref=f17e255]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=860
+                - img [ref=f17e256] [cursor=pointer]
+            - listitem [ref=f17e257]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=290
+                - img [ref=f17e258] [cursor=pointer]
+            - listitem [ref=f17e259]:
+              - link:
+                - /url: /sub/portfolio.asp?Txt_agnumber=745
+                - img [ref=f17e260] [cursor=pointer]
+          - generic [ref=f17e262]:
+            - list [ref=f17e263]:
+              - listitem [ref=f17e264]:
+                - generic [ref=f17e265]:
+                  - generic [ref=f17e266]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28356
+                      - img [ref=f17e267] [cursor=pointer]
+                  - generic [ref=f17e268]:
+                    - paragraph [ref=f17e269]:
+                      - link "서브큐" [ref=f17e270] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e271]: 26.12.03
+                  - generic [ref=f17e272]:
+                    - generic [ref=f17e274]:
+                      - term [ref=f17e275]:
+                        - link [ref=f17e276] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e278]:
+                        - link [ref=f17e279] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e281]:
+                        - link [ref=f17e282] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28356
+                    - paragraph [ref=f17e284]: 1,861
+              - listitem [ref=f17e285]:
+                - generic [ref=f17e286]:
+                  - generic [ref=f17e287]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28466
+                      - img [ref=f17e288] [cursor=pointer]
+                  - generic [ref=f17e289]:
+                    - paragraph [ref=f17e290]:
+                      - link "밀리레이어" [ref=f17e291] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e292]: 26.11.28
+                  - generic [ref=f17e293]:
+                    - generic [ref=f17e295]:
+                      - term [ref=f17e296]:
+                        - link [ref=f17e297] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e299]:
+                        - link [ref=f17e300] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e302]:
+                        - link [ref=f17e303] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28466
+                    - paragraph [ref=f17e305]: 4,874
+              - listitem [ref=f17e306]:
+                - generic [ref=f17e307]:
+                  - generic [ref=f17e308]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28465
+                      - img [ref=f17e309] [cursor=pointer]
+                  - generic [ref=f17e310]:
+                    - paragraph [ref=f17e311]:
+                      - link "어반베리어" [ref=f17e312] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e313]: 26.11.27
+                  - generic [ref=f17e314]:
+                    - generic [ref=f17e316]:
+                      - term [ref=f17e317]:
+                        - link [ref=f17e318] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e320]:
+                        - link [ref=f17e321] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e323]:
+                        - link [ref=f17e324] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28465
+                    - paragraph [ref=f17e326]: 5,244
+              - listitem [ref=f17e327]:
+                - generic [ref=f17e328]:
+                  - generic [ref=f17e329]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28446
+                      - img [ref=f17e330] [cursor=pointer]
+                  - generic [ref=f17e331]:
+                    - paragraph [ref=f17e332]:
+                      - link "칼로커트" [ref=f17e333] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e334]: 26.11.27
+                  - generic [ref=f17e335]:
+                    - generic [ref=f17e337]:
+                      - term [ref=f17e338]:
+                        - link [ref=f17e339] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e341]:
+                        - link [ref=f17e342] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e344]:
+                        - link [ref=f17e345] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28446
+                    - paragraph [ref=f17e347]: 3,508
+              - listitem [ref=f17e348]:
+                - generic [ref=f17e349]:
+                  - generic [ref=f17e350]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28270
+                      - img [ref=f17e351] [cursor=pointer]
+                  - generic [ref=f17e352]:
+                    - paragraph [ref=f17e353]:
+                      - link "KOMMINI 콤미니" [ref=f17e354] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e355]: 26.11.12
+                  - generic [ref=f17e356]:
+                    - generic [ref=f17e358]:
+                      - term [ref=f17e359]:
+                        - link [ref=f17e360] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e362]:
+                        - link [ref=f17e363] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e365]:
+                        - link [ref=f17e366] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28270
+                    - paragraph [ref=f17e368]: 8,758
+              - listitem [ref=f17e369]:
+                - generic [ref=f17e370]:
+                  - generic [ref=f17e371]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28182
+                      - img [ref=f17e372] [cursor=pointer]
+                  - generic [ref=f17e373]:
+                    - paragraph [ref=f17e374]:
+                      - link "숏플로우" [ref=f17e375] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e376]: 26.11.03
+                  - generic [ref=f17e377]:
+                    - generic [ref=f17e379]:
+                      - term [ref=f17e380]:
+                        - link [ref=f17e381] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e383]:
+                        - link [ref=f17e384] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e386]:
+                        - link [ref=f17e387] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28182
+                    - paragraph [ref=f17e389]: 12,121
+              - listitem [ref=f17e390]:
+                - generic [ref=f17e391]:
+                  - generic [ref=f17e392]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28080
+                      - img [ref=f17e393] [cursor=pointer]
+                  - generic [ref=f17e394]:
+                    - paragraph [ref=f17e395]:
+                      - link "소니스토어" [ref=f17e396] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e397]: 26.11.02
+                  - generic [ref=f17e398]:
+                    - generic [ref=f17e400]:
+                      - term [ref=f17e401]:
+                        - link [ref=f17e402] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e404]:
+                        - link [ref=f17e405] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e407]:
+                        - link [ref=f17e408] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28080
+                    - paragraph [ref=f17e410]: 10,571
+              - listitem [ref=f17e411]:
+                - generic [ref=f17e412]:
+                  - generic [ref=f17e413]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28056
+                      - img [ref=f17e414] [cursor=pointer]
+                  - generic [ref=f17e415]:
+                    - paragraph [ref=f17e416]:
+                      - link "유닉스" [ref=f17e417] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e418]: 26.10.30
+                  - generic [ref=f17e419]:
+                    - generic [ref=f17e421]:
+                      - term [ref=f17e422]:
+                        - link [ref=f17e423] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e425]:
+                        - link [ref=f17e426] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e428]:
+                        - link [ref=f17e429] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=28056
+                    - paragraph [ref=f17e431]: 11,024
+              - listitem [ref=f17e432]:
+                - generic [ref=f17e433]:
+                  - generic [ref=f17e434]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27796
+                      - img [ref=f17e435] [cursor=pointer]
+                  - generic [ref=f17e436]:
+                    - paragraph [ref=f17e437]:
+                      - link "카누 바리스타 챔피언십 한정판 신제품 마이크로사이트" [ref=f17e438] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e439]: 26.10.12
+                  - generic [ref=f17e440]:
+                    - generic [ref=f17e442]:
+                      - term [ref=f17e443]:
+                        - link [ref=f17e444] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e446]:
+                        - link [ref=f17e447] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e449]:
+                        - link [ref=f17e450] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27796
+                    - paragraph [ref=f17e452]: 18,771
+              - listitem [ref=f17e453]:
+                - generic [ref=f17e454]:
+                  - generic [ref=f17e455]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27489
+                      - img [ref=f17e456] [cursor=pointer]
+                  - generic [ref=f17e457]:
+                    - paragraph [ref=f17e458]:
+                      - link "신세계V" [ref=f17e459] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e460]: 26.08.28
+                  - generic [ref=f17e461]:
+                    - generic [ref=f17e463]:
+                      - term [ref=f17e464]:
+                        - link [ref=f17e465] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e467]:
+                        - link [ref=f17e468] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e470]:
+                        - link [ref=f17e471] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27489
+                    - paragraph [ref=f17e473]: 17,958
+              - listitem [ref=f17e474]:
+                - generic [ref=f17e475]:
+                  - generic [ref=f17e476]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27337
+                      - img [ref=f17e477] [cursor=pointer]
+                  - generic [ref=f17e478]:
+                    - paragraph [ref=f17e479]:
+                      - link "CUCKOO" [ref=f17e480] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e481]: 26.08.20
+                  - generic [ref=f17e482]:
+                    - generic [ref=f17e484]:
+                      - term [ref=f17e485]:
+                        - link [ref=f17e486] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e488]:
+                        - link [ref=f17e489] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e491]:
+                        - link [ref=f17e492] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27337
+                    - paragraph [ref=f17e494]: 19,542
+              - listitem [ref=f17e495]:
+                - generic [ref=f17e496]:
+                  - generic [ref=f17e497]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27358
+                      - img [ref=f17e498] [cursor=pointer]
+                  - generic [ref=f17e499]:
+                    - paragraph [ref=f17e500]:
+                      - link "정원e샵" [ref=f17e501] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e502]: 26.08.18
+                  - generic [ref=f17e503]:
+                    - generic [ref=f17e505]:
+                      - term [ref=f17e506]:
+                        - link [ref=f17e507] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e509]:
+                        - link [ref=f17e510] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e512]:
+                        - link [ref=f17e513] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27358
+                    - paragraph [ref=f17e515]: 19,217
+              - listitem [ref=f17e516]:
+                - generic [ref=f17e517]:
+                  - generic [ref=f17e518]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27355
+                      - img [ref=f17e519] [cursor=pointer]
+                  - generic [ref=f17e520]:
+                    - paragraph [ref=f17e521]:
+                      - link "코오롱몰" [ref=f17e522] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e523]: 26.08.05
+                  - generic [ref=f17e524]:
+                    - generic [ref=f17e526]:
+                      - term [ref=f17e527]:
+                        - link [ref=f17e528] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e530]:
+                        - link [ref=f17e531] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e533]:
+                        - link [ref=f17e534] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27355
+                    - paragraph [ref=f17e536]: 19,837
+              - listitem [ref=f17e537]:
+                - generic [ref=f17e538]:
+                  - generic [ref=f17e539]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27320
+                      - img [ref=f17e540] [cursor=pointer]
+                  - generic [ref=f17e541]:
+                    - paragraph [ref=f17e542]:
+                      - link "모리스" [ref=f17e543] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e544]: 26.07.29
+                  - generic [ref=f17e545]:
+                    - generic [ref=f17e547]:
+                      - term [ref=f17e548]:
+                        - link [ref=f17e549] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e551]:
+                        - link [ref=f17e552] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e554]:
+                        - link [ref=f17e555] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27320
+                    - paragraph [ref=f17e557]: 35,064
+              - listitem [ref=f17e558]:
+                - generic [ref=f17e559]:
+                  - generic [ref=f17e560]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27282
+                      - img [ref=f17e561] [cursor=pointer]
+                  - generic [ref=f17e562]:
+                    - paragraph [ref=f17e563]:
+                      - link "유니클로" [ref=f17e564] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e565]: 26.07.15
+                  - generic [ref=f17e566]:
+                    - generic [ref=f17e568]:
+                      - term [ref=f17e569]:
+                        - link [ref=f17e570] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e572]:
+                        - link [ref=f17e573] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e575]:
+                        - link [ref=f17e576] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27282
+                    - paragraph [ref=f17e578]: 16,367
+              - listitem [ref=f17e579]:
+                - generic [ref=f17e580]:
+                  - generic [ref=f17e581]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27283
+                      - img [ref=f17e582] [cursor=pointer]
+                  - generic [ref=f17e583]:
+                    - paragraph [ref=f17e584]:
+                      - link "케빈스룸" [ref=f17e585] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e586]: 26.07.14
+                  - generic [ref=f17e587]:
+                    - generic [ref=f17e589]:
+                      - term [ref=f17e590]:
+                        - link [ref=f17e591] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e593]:
+                        - link [ref=f17e594] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e596]:
+                        - link [ref=f17e597] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27283
+                    - paragraph [ref=f17e599]: 26,567
+              - listitem [ref=f17e600]:
+                - generic [ref=f17e601]:
+                  - generic [ref=f17e602]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27212
+                      - img [ref=f17e603] [cursor=pointer]
+                  - generic [ref=f17e604]:
+                    - paragraph [ref=f17e605]:
+                      - link "애드웰" [ref=f17e606] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e607]: 26.07.02
+                  - generic [ref=f17e608]:
+                    - generic [ref=f17e610]:
+                      - term [ref=f17e611]:
+                        - link [ref=f17e612] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e614]:
+                        - link [ref=f17e615] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e617]:
+                        - link [ref=f17e618] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27212
+                    - paragraph [ref=f17e620]: 33,339
+              - listitem [ref=f17e621]:
+                - generic [ref=f17e622]:
+                  - generic [ref=f17e623]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27160
+                      - img [ref=f17e624] [cursor=pointer]
+                  - generic [ref=f17e625]:
+                    - paragraph [ref=f17e626]:
+                      - link "더씨앤엠" [ref=f17e627] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e628]: 26.06.24
+                  - generic [ref=f17e629]:
+                    - generic [ref=f17e631]:
+                      - term [ref=f17e632]:
+                        - link [ref=f17e633] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e635]:
+                        - link [ref=f17e636] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e638]:
+                        - link [ref=f17e639] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27160
+                    - paragraph [ref=f17e641]: 31,522
+              - listitem [ref=f17e642]:
+                - generic [ref=f17e643]:
+                  - generic [ref=f17e644]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27111
+                      - img [ref=f17e645] [cursor=pointer]
+                  - generic [ref=f17e646]:
+                    - paragraph [ref=f17e647]:
+                      - link "윌비플레이" [ref=f17e648] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e649]: 26.06.10
+                  - generic [ref=f17e650]:
+                    - generic [ref=f17e652]:
+                      - term [ref=f17e653]:
+                        - link [ref=f17e654] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e656]:
+                        - link [ref=f17e657] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e659]:
+                        - link [ref=f17e660] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27111
+                    - paragraph [ref=f17e662]: 16,198
+              - listitem [ref=f17e663]:
+                - generic [ref=f17e664]:
+                  - generic [ref=f17e665]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27077
+                      - img [ref=f17e666] [cursor=pointer]
+                  - generic [ref=f17e667]:
+                    - paragraph [ref=f17e668]:
+                      - link "말본골프" [ref=f17e669] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e670]: 26.06.04
+                  - generic [ref=f17e671]:
+                    - generic [ref=f17e673]:
+                      - term [ref=f17e674]:
+                        - link [ref=f17e675] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e677]:
+                        - link [ref=f17e678] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e680]:
+                        - link [ref=f17e681] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27077
+                    - paragraph [ref=f17e683]: 29,365
+              - listitem [ref=f17e684]:
+                - generic [ref=f17e685]:
+                  - generic [ref=f17e686]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27074
+                      - img [ref=f17e687] [cursor=pointer]
+                  - generic [ref=f17e688]:
+                    - paragraph [ref=f17e689]:
+                      - link "푸마" [ref=f17e690] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e691]: 26.06.02
+                  - generic [ref=f17e692]:
+                    - generic [ref=f17e694]:
+                      - term [ref=f17e695]:
+                        - link [ref=f17e696] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e698]:
+                        - link [ref=f17e699] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e701]:
+                        - link [ref=f17e702] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27074
+                    - paragraph [ref=f17e704]: 17,340
+              - listitem [ref=f17e705]:
+                - generic [ref=f17e706]:
+                  - generic [ref=f17e707]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27053
+                      - img [ref=f17e708] [cursor=pointer]
+                  - generic [ref=f17e709]:
+                    - paragraph [ref=f17e710]:
+                      - link "힌스" [ref=f17e711] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e712]: 26.06.01
+                  - generic [ref=f17e713]:
+                    - generic [ref=f17e715]:
+                      - term [ref=f17e716]:
+                        - link [ref=f17e717] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e719]:
+                        - link [ref=f17e720] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e722]:
+                        - link [ref=f17e723] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27053
+                    - paragraph [ref=f17e725]: 32,953
+              - listitem [ref=f17e726]:
+                - generic [ref=f17e727]:
+                  - generic [ref=f17e728]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27016
+                      - img [ref=f17e729] [cursor=pointer]
+                  - generic [ref=f17e730]:
+                    - paragraph [ref=f17e731]:
+                      - link "에프엠케이" [ref=f17e732] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e733]: 26.05.19
+                  - generic [ref=f17e734]:
+                    - generic [ref=f17e736]:
+                      - term [ref=f17e737]:
+                        - link [ref=f17e738] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e740]:
+                        - link [ref=f17e741] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e743]:
+                        - link [ref=f17e744] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27016
+                    - paragraph [ref=f17e746]: 28,786
+              - listitem [ref=f17e747]:
+                - generic [ref=f17e748]:
+                  - generic [ref=f17e749]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26881
+                      - img [ref=f17e750] [cursor=pointer]
+                  - generic [ref=f17e751]:
+                    - paragraph [ref=f17e752]:
+                      - link "뉴오리진" [ref=f17e753] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e754]: 26.04.24
+                  - generic [ref=f17e755]:
+                    - generic [ref=f17e757]:
+                      - term [ref=f17e758]:
+                        - link [ref=f17e759] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e761]:
+                        - link [ref=f17e762] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e764]:
+                        - link [ref=f17e765] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26881
+                    - paragraph [ref=f17e767]: 29,618
+              - listitem [ref=f17e768]:
+                - generic [ref=f17e769]:
+                  - generic [ref=f17e770]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26871
+                      - img [ref=f17e771] [cursor=pointer]
+                  - generic [ref=f17e772]:
+                    - paragraph [ref=f17e773]:
+                      - link "디에이치투랩스" [ref=f17e774] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e775]: 26.04.16
+                  - generic [ref=f17e776]:
+                    - generic [ref=f17e778]:
+                      - term [ref=f17e779]:
+                        - link [ref=f17e780] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e782]:
+                        - link [ref=f17e783] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e785]:
+                        - link [ref=f17e786] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26871
+                    - paragraph [ref=f17e788]: 30,527
+              - listitem [ref=f17e789]:
+                - generic [ref=f17e790]:
+                  - generic [ref=f17e791]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26870
+                      - img [ref=f17e792] [cursor=pointer]
+                  - generic [ref=f17e793]:
+                    - paragraph [ref=f17e794]:
+                      - link "펫팜" [ref=f17e795] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e796]: 26.04.16
+                  - generic [ref=f17e797]:
+                    - generic [ref=f17e799]:
+                      - term [ref=f17e800]:
+                        - link [ref=f17e801] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e803]:
+                        - link [ref=f17e804] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e806]:
+                        - link [ref=f17e807] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26870
+                    - paragraph [ref=f17e809]: 30,413
+              - listitem [ref=f17e810]:
+                - generic [ref=f17e811]:
+                  - generic [ref=f17e812]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26788
+                      - img [ref=f17e813] [cursor=pointer]
+                  - generic [ref=f17e814]:
+                    - paragraph [ref=f17e815]:
+                      - link "요리엔" [ref=f17e816] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e817]: 26.04.01
+                  - generic [ref=f17e818]:
+                    - generic [ref=f17e820]:
+                      - term [ref=f17e821]:
+                        - link [ref=f17e822] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e824]:
+                        - link [ref=f17e825] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e827]:
+                        - link [ref=f17e828] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26788
+                    - paragraph [ref=f17e830]: 28,789
+              - listitem [ref=f17e831]:
+                - generic [ref=f17e832]:
+                  - generic [ref=f17e833]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26635
+                      - img [ref=f17e834] [cursor=pointer]
+                  - generic [ref=f17e835]:
+                    - paragraph [ref=f17e836]:
+                      - link "티센트" [ref=f17e837] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e838]: 26.03.04
+                  - generic [ref=f17e839]:
+                    - generic [ref=f17e841]:
+                      - term [ref=f17e842]:
+                        - link [ref=f17e843] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e845]:
+                        - link [ref=f17e846] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e848]:
+                        - link [ref=f17e849] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26635
+                    - paragraph [ref=f17e851]: 33,013
+              - listitem [ref=f17e852]:
+                - generic [ref=f17e853]:
+                  - generic [ref=f17e854]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26560
+                      - img [ref=f17e855] [cursor=pointer]
+                  - generic [ref=f17e856]:
+                    - paragraph [ref=f17e857]:
+                      - link "에코미니멀" [ref=f17e858] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e859]: 26.02.13
+                  - generic [ref=f17e860]:
+                    - generic [ref=f17e862]:
+                      - term [ref=f17e863]:
+                        - link [ref=f17e864] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e866]:
+                        - link [ref=f17e867] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e869]:
+                        - link [ref=f17e870] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26560
+                    - paragraph [ref=f17e872]: 37,167
+              - listitem [ref=f17e873]:
+                - generic [ref=f17e874]:
+                  - generic [ref=f17e875]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26537
+                      - img [ref=f17e876] [cursor=pointer]
+                  - generic [ref=f17e877]:
+                    - paragraph [ref=f17e878]:
+                      - link "까사미아" [ref=f17e879] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e880]: 26.02.10
+                  - generic [ref=f17e881]:
+                    - generic [ref=f17e883]:
+                      - term [ref=f17e884]:
+                        - link [ref=f17e885] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e887]:
+                        - link [ref=f17e888] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e890]:
+                        - link [ref=f17e891] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26537
+                    - paragraph [ref=f17e893]: 39,148
+              - listitem [ref=f17e894]:
+                - generic [ref=f17e895]:
+                  - generic [ref=f17e896]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26440
+                      - img [ref=f17e897] [cursor=pointer]
+                  - generic [ref=f17e898]:
+                    - paragraph [ref=f17e899]:
+                      - link "코닥 어페럴" [ref=f17e900] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e901]: 26.01.27
+                  - generic [ref=f17e902]:
+                    - generic [ref=f17e904]:
+                      - term [ref=f17e905]:
+                        - link [ref=f17e906] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e908]:
+                        - link [ref=f17e909] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e911]:
+                        - link [ref=f17e912] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26440
+                    - paragraph [ref=f17e914]: 33,538
+              - listitem [ref=f17e915]:
+                - generic [ref=f17e916]:
+                  - generic [ref=f17e917]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26422
+                      - img [ref=f17e918] [cursor=pointer]
+                  - generic [ref=f17e919]:
+                    - paragraph [ref=f17e920]:
+                      - link "아식스" [ref=f17e921] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e922]: 26.01.22
+                  - generic [ref=f17e923]:
+                    - generic [ref=f17e925]:
+                      - term [ref=f17e926]:
+                        - link [ref=f17e927] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e929]:
+                        - link [ref=f17e930] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e932]:
+                        - link [ref=f17e933] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26422
+                    - paragraph [ref=f17e935]: 29,770
+              - listitem [ref=f17e936]:
+                - generic [ref=f17e937]:
+                  - generic [ref=f17e938]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26398
+                      - img [ref=f17e939] [cursor=pointer]
+                  - generic [ref=f17e940]:
+                    - paragraph [ref=f17e941]:
+                      - link "아가방앤컴퍼니" [ref=f17e942] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e943]: 26.01.21
+                  - generic [ref=f17e944]:
+                    - generic [ref=f17e946]:
+                      - term [ref=f17e947]:
+                        - link [ref=f17e948] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e950]:
+                        - link [ref=f17e951] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e953]:
+                        - link [ref=f17e954] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26398
+                    - paragraph [ref=f17e956]: 28,044
+              - listitem [ref=f17e957]:
+                - generic [ref=f17e958]:
+                  - generic [ref=f17e959]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26348
+                      - img [ref=f17e960] [cursor=pointer]
+                  - generic [ref=f17e961]:
+                    - paragraph [ref=f17e962]:
+                      - link "노블레스닷컴" [ref=f17e963] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e964]: 26.01.08
+                  - generic [ref=f17e965]:
+                    - generic [ref=f17e967]:
+                      - term [ref=f17e968]:
+                        - link [ref=f17e969] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e971]:
+                        - link [ref=f17e972] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e974]:
+                        - link [ref=f17e975] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26348
+                    - paragraph [ref=f17e977]: 27,203
+              - listitem [ref=f17e978]:
+                - generic [ref=f17e979]:
+                  - generic [ref=f17e980]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26271
+                      - img [ref=f17e981] [cursor=pointer]
+                  - generic [ref=f17e982]:
+                    - paragraph [ref=f17e983]:
+                      - link "톰 THOME" [ref=f17e984] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e985]: 25.12.26
+                  - generic [ref=f17e986]:
+                    - generic [ref=f17e988]:
+                      - term [ref=f17e989]:
+                        - link [ref=f17e990] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e992]:
+                        - link [ref=f17e993] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e995]:
+                        - link [ref=f17e996] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26271
+                    - paragraph [ref=f17e998]: 25,886
+              - listitem [ref=f17e999]:
+                - generic [ref=f17e1000]:
+                  - generic [ref=f17e1001]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26246
+                      - img [ref=f17e1002] [cursor=pointer]
+                  - generic [ref=f17e1003]:
+                    - paragraph [ref=f17e1004]:
+                      - link "더기어샵" [ref=f17e1005] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1006]: 25.12.18
+                  - generic [ref=f17e1007]:
+                    - generic [ref=f17e1009]:
+                      - term [ref=f17e1010]:
+                        - link [ref=f17e1011] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1013]:
+                        - link [ref=f17e1014] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1016]:
+                        - link [ref=f17e1017] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26246
+                    - paragraph [ref=f17e1019]: 40,654
+              - listitem [ref=f17e1020]:
+                - generic [ref=f17e1021]:
+                  - generic [ref=f17e1022]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26167
+                      - img [ref=f17e1023] [cursor=pointer]
+                  - generic [ref=f17e1024]:
+                    - paragraph [ref=f17e1025]:
+                      - link "Vemontes korea" [ref=f17e1026] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1027]: 25.12.12
+                  - generic [ref=f17e1028]:
+                    - generic [ref=f17e1030]:
+                      - term [ref=f17e1031]:
+                        - link [ref=f17e1032] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1034]:
+                        - link [ref=f17e1035] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1037]:
+                        - link [ref=f17e1038] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26167
+                    - paragraph [ref=f17e1040]: 37,759
+              - listitem [ref=f17e1041]:
+                - generic [ref=f17e1042]:
+                  - generic [ref=f17e1043]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26141
+                      - img [ref=f17e1044] [cursor=pointer]
+                  - generic [ref=f17e1045]:
+                    - paragraph [ref=f17e1046]:
+                      - link "룩스루" [ref=f17e1047] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1048]: 25.12.08
+                  - generic [ref=f17e1049]:
+                    - generic [ref=f17e1051]:
+                      - term [ref=f17e1052]:
+                        - link [ref=f17e1053] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1055]:
+                        - link [ref=f17e1056] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1058]:
+                        - link [ref=f17e1059] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26141
+                    - paragraph [ref=f17e1061]: 42,939
+              - listitem [ref=f17e1062]:
+                - generic [ref=f17e1063]:
+                  - generic [ref=f17e1064]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26300
+                      - img [ref=f17e1065] [cursor=pointer]
+                  - generic [ref=f17e1066]:
+                    - paragraph [ref=f17e1067]:
+                      - link "엔씨모바일 일본 스토어" [ref=f17e1068] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1069]: 25.11.19
+                  - generic [ref=f17e1070]:
+                    - generic [ref=f17e1072]:
+                      - term [ref=f17e1073]:
+                        - link [ref=f17e1074] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1076]:
+                        - link [ref=f17e1077] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1079]:
+                        - link [ref=f17e1080] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=26300
+                    - paragraph [ref=f17e1082]: 10,924
+              - listitem [ref=f17e1083]:
+                - generic [ref=f17e1084]:
+                  - generic [ref=f17e1085]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25998
+                      - img [ref=f17e1086] [cursor=pointer]
+                  - generic [ref=f17e1087]:
+                    - paragraph [ref=f17e1088]:
+                      - link "얌스토어" [ref=f17e1089] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1090]: 25.11.14
+                  - generic [ref=f17e1091]:
+                    - generic [ref=f17e1093]:
+                      - term [ref=f17e1094]:
+                        - link [ref=f17e1095] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1097]:
+                        - link [ref=f17e1098] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1100]:
+                        - link [ref=f17e1101] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25998
+                    - paragraph [ref=f17e1103]: 38,917
+              - listitem [ref=f17e1104]:
+                - generic [ref=f17e1105]:
+                  - generic [ref=f17e1106]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25997
+                      - img [ref=f17e1107] [cursor=pointer]
+                  - generic [ref=f17e1108]:
+                    - paragraph [ref=f17e1109]:
+                      - link "LG전자 홈스타일" [ref=f17e1110] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1111]: 25.11.14
+                  - generic [ref=f17e1112]:
+                    - generic [ref=f17e1114]:
+                      - term [ref=f17e1115]:
+                        - link [ref=f17e1116] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1118]:
+                        - link [ref=f17e1119] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1121]:
+                        - link [ref=f17e1122] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25997
+                    - paragraph [ref=f17e1124]: 35,211
+              - listitem [ref=f17e1125]:
+                - generic [ref=f17e1126]:
+                  - generic [ref=f17e1127]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25923
+                      - img [ref=f17e1128] [cursor=pointer]
+                  - generic [ref=f17e1129]:
+                    - paragraph [ref=f17e1130]:
+                      - link "하이스토어" [ref=f17e1131] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1132]: 25.11.13
+                  - generic [ref=f17e1133]:
+                    - generic [ref=f17e1135]:
+                      - term [ref=f17e1136]:
+                        - link [ref=f17e1137] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1139]:
+                        - link [ref=f17e1140] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1142]:
+                        - link [ref=f17e1143] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25923
+                    - paragraph [ref=f17e1145]: 44,354
+              - listitem [ref=f17e1146]:
+                - generic [ref=f17e1147]:
+                  - generic [ref=f17e1148]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25975
+                      - img [ref=f17e1149] [cursor=pointer]
+                  - generic [ref=f17e1150]:
+                    - paragraph [ref=f17e1151]:
+                      - link "플래튼" [ref=f17e1152] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1153]: 25.11.11
+                  - generic [ref=f17e1154]:
+                    - generic [ref=f17e1156]:
+                      - term [ref=f17e1157]:
+                        - link [ref=f17e1158] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1160]:
+                        - link [ref=f17e1161] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1163]:
+                        - link [ref=f17e1164] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25975
+                    - paragraph [ref=f17e1166]: 46,036
+              - listitem [ref=f17e1167]:
+                - generic [ref=f17e1168]:
+                  - generic [ref=f17e1169]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25947
+                      - img [ref=f17e1170] [cursor=pointer]
+                  - generic [ref=f17e1171]:
+                    - paragraph [ref=f17e1172]:
+                      - link "DOD KOREA" [ref=f17e1173] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1174]: 25.11.04
+                  - generic [ref=f17e1175]:
+                    - generic [ref=f17e1177]:
+                      - term [ref=f17e1178]:
+                        - link [ref=f17e1179] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1181]:
+                        - link [ref=f17e1182] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1184]:
+                        - link [ref=f17e1185] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25947
+                    - paragraph [ref=f17e1187]: 39,894
+              - listitem [ref=f17e1188]:
+                - generic [ref=f17e1189]:
+                  - generic [ref=f17e1190]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25921
+                      - img [ref=f17e1191] [cursor=pointer]
+                  - generic [ref=f17e1192]:
+                    - paragraph [ref=f17e1193]:
+                      - link "아이스크림몰" [ref=f17e1194] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1195]: 25.10.30
+                  - generic [ref=f17e1196]:
+                    - generic [ref=f17e1198]:
+                      - term [ref=f17e1199]:
+                        - link [ref=f17e1200] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1202]:
+                        - link [ref=f17e1203] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1205]:
+                        - link [ref=f17e1206] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25921
+                    - paragraph [ref=f17e1208]: 51,072
+              - listitem [ref=f17e1209]:
+                - generic [ref=f17e1210]:
+                  - generic [ref=f17e1211]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25919
+                      - img [ref=f17e1212] [cursor=pointer]
+                  - generic [ref=f17e1213]:
+                    - paragraph [ref=f17e1214]:
+                      - link "DK 온라인스토어" [ref=f17e1215] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1216]: 25.10.27
+                  - generic [ref=f17e1217]:
+                    - generic [ref=f17e1219]:
+                      - term [ref=f17e1220]:
+                        - link [ref=f17e1221] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1223]:
+                        - link [ref=f17e1224] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1226]:
+                        - link [ref=f17e1227] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25919
+                    - paragraph [ref=f17e1229]: 25,917
+              - listitem [ref=f17e1230]:
+                - generic [ref=f17e1231]:
+                  - generic [ref=f17e1232]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25850
+                      - img [ref=f17e1233] [cursor=pointer]
+                  - generic [ref=f17e1234]:
+                    - paragraph [ref=f17e1235]:
+                      - link "에넥스" [ref=f17e1236] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1237]: 25.10.17
+                  - generic [ref=f17e1238]:
+                    - generic [ref=f17e1240]:
+                      - term [ref=f17e1241]:
+                        - link [ref=f17e1242] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1244]:
+                        - link [ref=f17e1245] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1247]:
+                        - link [ref=f17e1248] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25850
+                    - paragraph [ref=f17e1250]: 30,149
+              - listitem [ref=f17e1251]:
+                - generic [ref=f17e1252]:
+                  - generic [ref=f17e1253]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25833
+                      - img [ref=f17e1254] [cursor=pointer]
+                  - generic [ref=f17e1255]:
+                    - paragraph [ref=f17e1256]:
+                      - link "일루미엘" [ref=f17e1257] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1258]: 25.10.15
+                  - generic [ref=f17e1259]:
+                    - generic [ref=f17e1261]:
+                      - term [ref=f17e1262]:
+                        - link [ref=f17e1263] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1265]:
+                        - link [ref=f17e1266] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1268]:
+                        - link [ref=f17e1269] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25833
+                    - paragraph [ref=f17e1271]: 55,602
+              - listitem [ref=f17e1272]:
+                - generic [ref=f17e1273]:
+                  - generic [ref=f17e1274]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25739
+                      - img [ref=f17e1275] [cursor=pointer]
+                  - generic [ref=f17e1276]:
+                    - paragraph [ref=f17e1277]:
+                      - link "도드람몰" [ref=f17e1278] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1279]: 25.09.24
+                  - generic [ref=f17e1280]:
+                    - generic [ref=f17e1282]:
+                      - term [ref=f17e1283]:
+                        - link [ref=f17e1284] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1286]:
+                        - link [ref=f17e1287] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1289]:
+                        - link [ref=f17e1290] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25739
+                    - paragraph [ref=f17e1292]: 57,890
+              - listitem [ref=f17e1293]:
+                - generic [ref=f17e1294]:
+                  - generic [ref=f17e1295]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25686
+                      - img [ref=f17e1296] [cursor=pointer]
+                  - generic [ref=f17e1297]:
+                    - paragraph [ref=f17e1298]:
+                      - link "메이크온" [ref=f17e1299] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1300]: 25.09.12
+                  - generic [ref=f17e1301]:
+                    - generic [ref=f17e1303]:
+                      - term [ref=f17e1304]:
+                        - link [ref=f17e1305] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1307]:
+                        - link [ref=f17e1308] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1310]:
+                        - link [ref=f17e1311] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25686
+                    - paragraph [ref=f17e1313]: 61,442
+              - listitem [ref=f17e1314]:
+                - generic [ref=f17e1315]:
+                  - generic [ref=f17e1316]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25684
+                      - img [ref=f17e1317] [cursor=pointer]
+                  - generic [ref=f17e1318]:
+                    - paragraph [ref=f17e1319]:
+                      - link "라보에이치" [ref=f17e1320] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1321]: 25.09.12
+                  - generic [ref=f17e1322]:
+                    - generic [ref=f17e1324]:
+                      - term [ref=f17e1325]:
+                        - link [ref=f17e1326] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1328]:
+                        - link [ref=f17e1329] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1331]:
+                        - link [ref=f17e1332] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25684
+                    - paragraph [ref=f17e1334]: 55,358
+              - listitem [ref=f17e1335]:
+                - generic [ref=f17e1336]:
+                  - generic [ref=f17e1337]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25661
+                      - img [ref=f17e1338] [cursor=pointer]
+                  - generic [ref=f17e1339]:
+                    - paragraph [ref=f17e1340]:
+                      - link "토리든 미국 스토어" [ref=f17e1341] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1342]: 25.09.04
+                  - generic [ref=f17e1343]:
+                    - generic [ref=f17e1345]:
+                      - term [ref=f17e1346]:
+                        - link [ref=f17e1347] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1349]:
+                        - link [ref=f17e1350] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1352]:
+                        - link [ref=f17e1353] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25661
+                    - paragraph [ref=f17e1355]: 41,026
+              - listitem [ref=f17e1356]:
+                - generic [ref=f17e1357]:
+                  - generic [ref=f17e1358]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25618
+                      - img [ref=f17e1359] [cursor=pointer]
+                  - generic [ref=f17e1360]:
+                    - paragraph [ref=f17e1361]:
+                      - link "24/7" [ref=f17e1362] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1363]: 25.09.04
+                  - generic [ref=f17e1364]:
+                    - generic [ref=f17e1366]:
+                      - term [ref=f17e1367]:
+                        - link [ref=f17e1368] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1370]:
+                        - link [ref=f17e1371] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1373]:
+                        - link [ref=f17e1374] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25618
+                    - paragraph [ref=f17e1376]: 27,588
+              - listitem [ref=f17e1377]:
+                - generic [ref=f17e1378]:
+                  - generic [ref=f17e1379]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25497
+                      - img [ref=f17e1380] [cursor=pointer]
+                  - generic [ref=f17e1381]:
+                    - paragraph [ref=f17e1382]:
+                      - link "더반찬" [ref=f17e1383] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1384]: 25.08.13
+                  - generic [ref=f17e1385]:
+                    - generic [ref=f17e1387]:
+                      - term [ref=f17e1388]:
+                        - link [ref=f17e1389] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1391]:
+                        - link [ref=f17e1392] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1394]:
+                        - link [ref=f17e1395] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25497
+                    - paragraph [ref=f17e1397]: 39,619
+              - listitem [ref=f17e1398]:
+                - generic [ref=f17e1399]:
+                  - generic [ref=f17e1400]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25390
+                      - img [ref=f17e1401] [cursor=pointer]
+                  - generic [ref=f17e1402]:
+                    - paragraph [ref=f17e1403]:
+                      - link "게스코리아" [ref=f17e1404] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1405]: 25.08.04
+                  - generic [ref=f17e1406]:
+                    - generic [ref=f17e1408]:
+                      - term [ref=f17e1409]:
+                        - link [ref=f17e1410] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1412]:
+                        - link [ref=f17e1413] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1415]:
+                        - link [ref=f17e1416] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25390
+                    - paragraph [ref=f17e1418]: 32,807
+              - listitem [ref=f17e1419]:
+                - generic [ref=f17e1420]:
+                  - generic [ref=f17e1421]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27335
+                      - img [ref=f17e1422] [cursor=pointer]
+                  - generic [ref=f17e1423]:
+                    - paragraph [ref=f17e1424]:
+                      - link "버프즈" [ref=f17e1425] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1426]: 25.07.23
+                  - generic [ref=f17e1427]:
+                    - generic [ref=f17e1429]:
+                      - term [ref=f17e1430]:
+                        - link [ref=f17e1431] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1433]:
+                        - link [ref=f17e1434] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1436]:
+                        - link [ref=f17e1437] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=27335
+                    - paragraph [ref=f17e1439]: 3,323
+              - listitem [ref=f17e1440]:
+                - generic [ref=f17e1441]:
+                  - generic [ref=f17e1442]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25244
+                      - img [ref=f17e1443] [cursor=pointer]
+                  - generic [ref=f17e1444]:
+                    - paragraph [ref=f17e1445]:
+                      - link "배럴" [ref=f17e1446] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1447]: 25.07.16
+                  - generic [ref=f17e1448]:
+                    - generic [ref=f17e1450]:
+                      - term [ref=f17e1451]:
+                        - link [ref=f17e1452] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1454]:
+                        - link [ref=f17e1455] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1457]:
+                        - link [ref=f17e1458] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25244
+                    - paragraph [ref=f17e1460]: 32,220
+              - listitem [ref=f17e1461]:
+                - generic [ref=f17e1462]:
+                  - generic [ref=f17e1463]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25187
+                      - img [ref=f17e1464] [cursor=pointer]
+                  - generic [ref=f17e1465]:
+                    - paragraph [ref=f17e1466]:
+                      - link "랄프 로렌" [ref=f17e1467] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1468]: 25.07.10
+                  - generic [ref=f17e1469]:
+                    - generic [ref=f17e1471]:
+                      - term [ref=f17e1472]:
+                        - link [ref=f17e1473] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1475]:
+                        - link [ref=f17e1476] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1478]:
+                        - link [ref=f17e1479] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25187
+                    - paragraph [ref=f17e1481]: 22,645
+              - listitem [ref=f17e1482]:
+                - generic [ref=f17e1483]:
+                  - generic [ref=f17e1484]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25176
+                      - img [ref=f17e1485] [cursor=pointer]
+                  - generic [ref=f17e1486]:
+                    - paragraph [ref=f17e1487]:
+                      - link "DK 온라인스토어" [ref=f17e1488] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1489]: 25.07.04
+                  - generic [ref=f17e1490]:
+                    - generic [ref=f17e1492]:
+                      - term [ref=f17e1493]:
+                        - link [ref=f17e1494] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1496]:
+                        - link [ref=f17e1497] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1499]:
+                        - link [ref=f17e1500] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=25176
+                    - paragraph [ref=f17e1502]: 26,361
+              - listitem [ref=f17e1503]:
+                - generic [ref=f17e1504]:
+                  - generic [ref=f17e1505]:
+                    - link:
+                      - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=24664
+                      - img [ref=f17e1506] [cursor=pointer]
+                  - generic [ref=f17e1507]:
+                    - paragraph [ref=f17e1508]:
+                      - link "벨로큐어" [ref=f17e1509] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                    - paragraph [ref=f17e1510]: 25.07.03
+                  - generic [ref=f17e1511]:
+                    - generic [ref=f17e1513]:
+                      - term [ref=f17e1514]:
+                        - link [ref=f17e1515] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1517]:
+                        - link [ref=f17e1518] [cursor=pointer]:
+                          - /url: javascript:void(0);
+                      - term [ref=f17e1520]:
+                        - link [ref=f17e1521] [cursor=pointer]:
+                          - /url: ./view.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=1&str_no=24664
+                    - paragraph [ref=f17e1523]: 36,346
+            - list [ref=f17e1525]:
+              - listitem [ref=f17e1526]:
+                - link "1" [ref=f17e1527] [cursor=pointer]:
+                  - /url: javascript:void(0)
+              - listitem [ref=f17e1528]:
+                - link "2" [ref=f17e1529] [cursor=pointer]:
+                  - /url: list.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=2
+              - listitem [ref=f17e1530]:
+                - link "3" [ref=f17e1531] [cursor=pointer]:
+                  - /url: list.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=3
+              - listitem [ref=f17e1532]:
+                - link "4" [ref=f17e1533] [cursor=pointer]:
+                  - /url: list.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=4
+              - listitem [ref=f17e1534]:
+                - link "5" [ref=f17e1535] [cursor=pointer]:
+                  - /url: list.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=5
+              - listitem [ref=f17e1536]:
+                - link "6" [ref=f17e1537] [cursor=pointer]:
+                  - /url: list.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=6
+              - listitem [ref=f17e1538]:
+                - link "7" [ref=f17e1539] [cursor=pointer]:
+                  - /url: list.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=7
+              - listitem [ref=f17e1540]:
+                - link "8" [ref=f17e1541] [cursor=pointer]:
+                  - /url: list.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=8
+              - listitem [ref=f17e1542]:
+                - link "9" [ref=f17e1543] [cursor=pointer]:
+                  - /url: list.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=9
+              - listitem [ref=f17e1544]:
+                - link "10" [ref=f17e1545] [cursor=pointer]:
+                  - /url: list.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=10
+              - listitem [ref=f17e1546]:
+                - link "...15" [ref=f17e1547] [cursor=pointer]:
+                  - /url: list.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=15
+              - listitem [ref=f17e1548]:
+                - link "▶" [ref=f17e1549] [cursor=pointer]:
+                  - /url: list.asp?displayrow=60&Txt_key=all&Txt_word=&Txt_agnumber=&Txt_fgbn=5&Txt_bcode1=020910001&Txt_gbflag=&Txt_bcode2=&Txt_bcode3=&Txt_bcode4=&Txt_bcode5=&Page=2
+        - generic [ref=f17e1550]:
+          - generic [ref=f17e1551]: 쇼핑 포트폴리오 많은 에이전시
+          - generic [ref=f17e1552]:
+            - generic [ref=f17e1554] [cursor=pointer]:
+              - generic [ref=f17e1555]:
+                - heading "삼백씨비티" [level=1] [ref=f17e1556]
+                - generic [ref=f17e1557]: 쇼피파이(Shopify) 를 이용한 글로벌 스토어 구축 전문 에이전시 Since 2017
+                - generic [ref=f17e1558]: 글로벌 스토어(D2C) 구축 및 마케팅, 유지보수, 운영 지원
+              - link [ref=f17e1560]:
+                - /url: portfolio.asp?Txt_agnumber=860
+                - paragraph [ref=f17e1561]: 포트폴리오 보러가기
+            - generic [ref=f17e1563] [cursor=pointer]:
+              - generic [ref=f17e1564]:
+                - heading "디자인위브" [level=1] [ref=f17e1565]
+                - generic [ref=f17e1566]: 기술과 감성이 만나다. 쇼핑몰 제작 1위 디자인위브
+                - generic [ref=f17e1567]: 쇼핑몰제작, 홈페이지제작, 솔루션
+              - link [ref=f17e1569]:
+                - /url: portfolio.asp?Txt_agnumber=60
+                - paragraph [ref=f17e1570]: 포트폴리오 보러가기
+            - generic [ref=f17e1572] [cursor=pointer]:
+              - generic [ref=f17e1573]:
+                - heading "이목디자인" [level=1] [ref=f17e1574]
+                - generic [ref=f17e1575]: 젊은 감각에서 나오는 창의적인 웹사이트 디자인
+              - link [ref=f17e1577]:
+                - /url: portfolio.asp?Txt_agnumber=687
+                - paragraph [ref=f17e1578]: 포트폴리오 보러가기
+        - generic [ref=f17e1579]:
+          - generic [ref=f17e1581] [cursor=pointer]:
+            - generic [ref=f17e1582]:
+              - heading "삼백씨비티" [level=1] [ref=f17e1583]
+              - generic [ref=f17e1584]: 쇼피파이(Shopify) 를 이용한 글로벌 스토어 구축 전문 에이전시 Since 2017
+              - generic [ref=f17e1585]: 글로벌 스토어(D2C) 구축 및 마케팅, 유지보수, 운영 지원
+            - link [ref=f17e1587]:
+              - /url: portfolio.asp?Txt_agnumber=860
+              - paragraph [ref=f17e1588]: 포트폴리오 보러가기
+          - generic [ref=f17e1590] [cursor=pointer]:
+            - generic [ref=f17e1591]:
+              - heading "유엘디자인" [level=1] [ref=f17e1592]
+              - generic [ref=f17e1593]: Better than expected! 유엘디자인에게는 한계가 없습니다.
+              - generic [ref=f17e1594]: 반응형 WEB구축, 차별화 디자인 및 모션, UX/UI 기획 디자인, 브랜드매니지먼트 등
+            - link [ref=f17e1596]:
+              - /url: portfolio.asp?Txt_agnumber=210
+              - paragraph [ref=f17e1597]: 포트폴리오 보러가기
+          - generic [ref=f17e1599] [cursor=pointer]:
+            - generic [ref=f17e1600]:
+              - heading "매스티지" [level=1] [ref=f17e1601]
+              - generic [ref=f17e1602]: 홈페이지 제작, 23년의 전문성. 차이를 만드는 매스티지
+              - generic [ref=f17e1603]: 각분야 최고의 전문가들이 모여 23년간 증명한 프리미엄 홈페이지 제작회사
+            - link [ref=f17e1605]:
+              - /url: portfolio.asp?Txt_agnumber=89
+              - paragraph [ref=f17e1606]: 포트폴리오 보러가기
+          - generic [ref=f17e1608] [cursor=pointer]:
+            - generic [ref=f17e1609]:
+              - heading "헤이하이컴퍼니" [level=1] [ref=f17e1610]
+              - generic [ref=f17e1611]: WE ARE AN INDEPENDENT DESIGN, AND VISUAL COMPANY
+            - link [ref=f17e1613]:
+              - /url: portfolio.asp?Txt_agnumber=745
+              - paragraph [ref=f17e1614]: 포트폴리오 보러가기
+          - generic [ref=f17e1616] [cursor=pointer]:
+            - generic [ref=f17e1617]:
+              - heading "리메인레이어" [level=1] [ref=f17e1618]
+              - generic [ref=f17e1619]: 유수의 프로젝트의 경험으로 Creative Insight를 선사합니다.
+            - link [ref=f17e1621]:
+              - /url: portfolio.asp?Txt_agnumber=724
+              - paragraph [ref=f17e1622]: 포트폴리오 보러가기
+          - generic [ref=f17e1624] [cursor=pointer]:
+            - generic [ref=f17e1625]:
+              - heading "거인소프트" [level=1] [ref=f17e1626]
+              - generic [ref=f17e1627]: 새로운 미래의 변화를 만들어 갑니다.
+              - generic [ref=f17e1628]: 기업홈페이지, 웹&모바일 제작, 웹어워드 대상, 수출바우처, UI/UX디자인, 유지보수
+            - link [ref=f17e1630]:
+              - /url: portfolio.asp?Txt_agnumber=15
+              - paragraph [ref=f17e1631]: 포트폴리오 보러가기
+          - generic [ref=f17e1633] [cursor=pointer]:
+            - generic [ref=f17e1634]:
+              - heading "브이더블유" [level=1] [ref=f17e1635]
+              - generic [ref=f17e1636]: 마음속의 원더랜드. V˚WONDERLAND EXTENSION
+              - generic [ref=f17e1637]: 브랜드아이덴티티 및 전략기획, 크리에이티브 디자인, 디지털 사이트 및 모바일 서비스 제작, 광고대행
+            - link [ref=f17e1639]:
+              - /url: portfolio.asp?Txt_agnumber=113
+              - paragraph [ref=f17e1640]: 포트폴리오 보러가기
+      - generic [ref=f17e1642]:
+        - generic [ref=f17e1643]:
+          - generic [ref=f17e1644]:
+            - generic [ref=f17e1645]: 공지사항
+            - list [ref=f17e1646]:
+              - listitem [ref=f17e1651]:
+                - link [ref=f17e1653] [cursor=pointer]:
+                  - /url: /boad/bd_news/1/egoread.asp?bd=1&seq=1743
+                  - paragraph [ref=f17e1654]: BEST 선정작 점수 변경 공지합니다.
+                - generic [ref=f17e1655]: 2026.04.10
+          - list [ref=f17e1657]:
+            - listitem [ref=f17e1658]:
+              - link "배너문의" [ref=f17e1659] [cursor=pointer]:
+                - /url: /sub/inquery.asp?int_gubun=2
+            - listitem [ref=f17e1660]:
+              - link "제휴문의" [ref=f17e1661] [cursor=pointer]:
+                - /url: /sub/inquery.asp?int_gubun=3
+        - generic [ref=f17e1662]:
+          - generic [ref=f17e1663]:
+            - list [ref=f17e1664]:
+              - listitem [ref=f17e1665]:
+                - link "제휴문의" [ref=f17e1666] [cursor=pointer]:
+                  - /url: /sub/inquery.asp?int_gubun=3
+              - listitem [ref=f17e1667]:
+                - link "이용약관" [ref=f17e1668] [cursor=pointer]:
+                  - /url: /sub/agreement.asp
+              - listitem [ref=f17e1669]:
+                - link "개인정보처리방침" [ref=f17e1670] [cursor=pointer]:
+                  - /url: /sub/privacy.asp
+              - listitem [ref=f17e1671]:
+                - link "공지사항" [ref=f17e1672] [cursor=pointer]:
+                  - /url: /boad/bd_news/1/egolist.asp?bd=1
+            - generic [ref=f17e1673]:
+              - paragraph [ref=f17e1674]: 굿디자인웹(GDWEB) | contact@gdweb.co.kr | TEL.031-994-1250 | 등록번호 263-16-01300
+              - paragraph [ref=f17e1675]: GDWEB All rights reserved
+          - link [ref=f17e1677] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - generic [ref=f17e1679]: FAMILY SITE

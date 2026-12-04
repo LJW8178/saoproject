@@ -1,0 +1,2 @@
+[    1025ms] [LOG] ok @ :1
+[    1025ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ :2

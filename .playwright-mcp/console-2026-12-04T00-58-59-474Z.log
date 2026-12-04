@@ -1,0 +1,39 @@
+[     280ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://www.serveq.co.kr/:7269
+[     280ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://www.serveq.co.kr/:7269
+[     382ms] [LOG] [viewport] 1920 x 953 @ https://www.dongtanjeil.kr/inc/js/basic.js?v=1795764942:929
+[     423ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://www.serveq.co.kr/:1
+[     423ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://www.serveq.co.kr/:1
+[     447ms] [LOG] --------------------------------------------------- @ https://serveq.co.kr/web/upload/appfiles/0zdpAngaKBFnlCcCqpCU4A/f2324093b78aad53eb9f9eb0b05eb39f.js?v=1796345939826:1
+[     447ms] [LOG] %c  PANDASSI . Banner   font-family:verdana; line-height:32px; font-size:19px; padding:8px 2px 5px 40px; color: undefined; background:#47415a url(http://www.pandassi.com/web/upload/_panda/logo.white.gif) 15px center / auto auto no-repeat; @ https://serveq.co.kr/web/upload/appfiles/0zdpAngaKBFnlCcCqpCU4A/f2324093b78aad53eb9f9eb0b05eb39f.js?v=1796345939826:1
+[     447ms] [LOG] %c . ver : 1.1.6 (2026-12-03 17:25:20) padding:4px 17px 3px 13px; font-family:tahoma; line-height:15px; font-size:10px; background-color: #343a40; color: #fff @ https://serveq.co.kr/web/upload/appfiles/0zdpAngaKBFnlCcCqpCU4A/f2324093b78aad53eb9f9eb0b05eb39f.js?v=1796345939826:1
+[     447ms] [LOG] %c . site-name : 서브큐 padding:4px 17px 3px 13px; font-family:tahoma; line-height:15px; font-size:10px; background-color: #343a40; color: #fff @ https://serveq.co.kr/web/upload/appfiles/0zdpAngaKBFnlCcCqpCU4A/f2324093b78aad53eb9f9eb0b05eb39f.js?v=1796345939826:1
+[     447ms] [LOG] %c . site-code : a0064f5163236e4e90d2 padding:4px 17px 3px 13px; font-family:tahoma; line-height:15px; font-size:10px; background-color: #343a40; color: #fff @ https://serveq.co.kr/web/upload/appfiles/0zdpAngaKBFnlCcCqpCU4A/f2324093b78aad53eb9f9eb0b05eb39f.js?v=1796345939826:1
+[     447ms] [LOG] --------------------------------------------------- @ https://serveq.co.kr/web/upload/appfiles/0zdpAngaKBFnlCcCqpCU4A/f2324093b78aad53eb9f9eb0b05eb39f.js?v=1796345939826:1
+[     693ms] [LOG] DOM loaded @ https://fin.rainbownine.net/js/across_adn_onsight_1.0.0.js:2345
+[    1100ms] [LOG] jQuery가 이미 존재합니다. @ https://fin.rainbownine.net/js/across_adn_onsight_1.0.0.js:2331
+[    1101ms] [LOG] {ui: 110106, ti: 24116361767, ref_times: 20261204095859, ref_host: , ref_url: } @ https://fin.rainbownine.net/js/across_adn_onsight_1.0.0.js:951
+[    1476ms] [LOG] %cKEEPGROW KAKAOSYNC / COPYRIGHT ⓒUNEEDCOMMS ALL RIGHTS RESERVED. font-size:12px;font-weight:bold;color:#5e81f4; @ https://storage.keepgrow.com/admin/kakaosync/cafe24/pc/kg_kakaoSync_pc_cafe24.js:3560
+[    1489ms] [LOG] %c IF %c A %c DO %c B %c 이프두 %c 마케팅 자동화 & 온사이트 마케팅 서비스 font-weight: bold;background-color:#313235;color:#ffffff; font-weight: bold;background-color:#313235;color:#ffffff;color:#ffc400 font-weight: bold;background-color:#313235;color:#ffffff; font-weight: bold;background-color:#313235;color:#ffffff;color:#ffc400 font-weight: bold font-weight: bold;background-color:#313235;color:#ffffff;background: linear-gradient(91.59deg, #107BF9 -0.96%, #E20A65 99.96%);border-radius:3px;padding:8px; @ https://script.ifdo.co.kr/jfullscript.js:1
+[    1497ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://www.serveq.co.kr/:1
+[    1497ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://www.serveq.co.kr/:1
+[    1692ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://www.serveq.co.kr/:1
+[    1692ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://www.serveq.co.kr/:1
+[    1735ms] [LOG] {pushad: Array(0), closing: Array(0), feedad: Array(0), quicklink: Array(0), uid: serveq_thesmc} @ https://fin.rainbownine.net/js/across_adn_onsight_1.0.0.js:964
+[    1793ms] [WARNING] [Meta Pixel] - Invalid parameter format for currency. Please refer https://developers.facebook.com/docs/meta-pixel/reference/ for valid parameter specifications. @ https://connect.facebook.net/en_US/fbevents.js:206
+[    1973ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://assets8.cre.ma/widgets/assets/pc-438ca819f044a22b6215383674de74ac073fa27112769dc32c12df76b90478eb.js:2
+[    1974ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://assets8.cre.ma/widgets/assets/pc-438ca819f044a22b6215383674de74ac073fa27112769dc32c12df76b90478eb.js:2
+[    2745ms] [LOG] SKIN_CODE:  skin16 @ https://app4you.cafe24.com/SmartPopup/tunnel/scriptTagContent:557
+[    3455ms] [LOG] [RTPlugin] Bootstrap version: v1.8.0 OK! @ https://rtplugin.rocket-tools.io/script/rt/bootstrap.js?vs=20261117095830.1&client_id=2JDcQeX3PiDZhDyf6eD4oB:2
+[    3492ms] [ERROR] [RTPlugin] Legacy SEO Header script detected. New Runtime was not loaded to prevent duplicate events. Remove the RocketTools SEO Header script. @ https://rtplugin.rocket-tools.io/script/rt/releases/v1.8.0/loader.js?vs=20261117095830.1&client_id=2JDcQeX3PiDZhDyf6eD4oB:2
+[    3606ms] [WARNING] Failed to decode downloaded font: https://www.serveq.co.kr/layout/basic/fonts/SamyangNeo-Bold.woff2 @ https://www.serveq.co.kr/:1740
+[    3606ms] [WARNING] OTS parsing error: invalid sfntVersion: -2147392239 @ https://www.serveq.co.kr/:1740
+[    3807ms] [LOG] Service Initialized @ https://script.rocket-tools.io/script/plugin-basic/index_basic.js:459
+[    3807ms] [LOG] Main Complete @ https://script.rocket-tools.io/script/plugin-basic/index_basic.js:2115
+[    4310ms] [LOG] Customer Initialized @ https://script.rocket-tools.io/script/plugin-basic/index_basic.js:523
+[    4310ms] [LOG] state:  normal , category:  main @ https://script.rocket-tools.io/script/plugin-basic/index_basic.js:994
+[    4341ms] [LOG] RB Not Detected @ https://script.rocket-tools.io/script/plugin-basic/index_basic.js:1251
+[    6398ms] [LOG] HS Complete @ https://script.rocket-tools.io/script/plugin-basic/index_basic.js:892
+[    6614ms] [LOG] Pixel Initialized:  3746435462309849 @ https://script.rocket-tools.io/script/plugin-basic/index_basic.js:591
+[    6617ms] [LOG] state:  normal , category:  main @ https://script.rocket-tools.io/script/plugin-basic/index_basic.js:994
+[    6617ms] [LOG] state:  normal , category:  main @ https://script.rocket-tools.io/script/plugin-basic/index_basic.js:994
+[    8530ms] [LOG] state:  normal , category:  main @ https://script.rocket-tools.io/script/plugin-basic/index_basic.js:994

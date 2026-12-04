@@ -1,0 +1,643 @@
+- generic [ref=f9e3]:
+  - progressbar [aria-hidden]
+  - generic [ref=f9e6]:
+    - navigation "사이트 전체":
+      - generic [ref=f9e8]:
+        - link "메인 콘텐츠로 건너뛰기" [ref=f9e9] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link "바닥글로 건너뛰기" [ref=f9e10] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - list "기본 탐색 데스크탑 메뉴" [ref=f9e11]:
+          - listitem [ref=f9e12]:
+            - link "behance.net으로 이동" [ref=f9e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f9e19]:
+            - link "둘러보기" [ref=f9e20] [cursor=pointer]:
+              - /url: /?tracking_source=nav20
+          - listitem [ref=f9e22]:
+            - link "직업" [ref=f9e23] [cursor=pointer]:
+              - /url: /joblist?tracking_source=nav20
+          - listitem [ref=f9e25]:
+            - link "클라이언트 작업" [ref=f9e26] [cursor=pointer]:
+              - /url: /freelance/dashboard?tracking_source=nav20
+          - listitem [ref=f9e28]:
+            - generic [ref=f9e29] [cursor=pointer]:
+              - link "리소스" [ref=f9e32]:
+                - /url: /resources/commissions?tracking_source=nav20
+              - generic:
+                - generic:
+                  - button "리소스 옵션 열기"
+          - listitem [ref=f9e33]
+          - listitem [ref=f9e35]:
+            - generic [ref=f9e36] [cursor=pointer]:
+              - link "채용" [ref=f9e39]:
+                - /url: /hire?tracking_source=nav20
+              - generic:
+                - generic:
+                  - button "채용 옵션 열기"
+        - link "지금 구매" [ref=f9e41] [cursor=pointer]:
+          - /url: /pro?tracking_source=nav20&promoid=MYYBRNSY&comparisonmodal=true
+        - generic [ref=f9e43]:
+          - link "작업 공유" [ref=f9e46] [cursor=pointer]:
+            - /url: /portfolio/editor?tracking_source=upload
+          - generic:
+            - generic:
+              - button "내 작업 공유 옵션 열기"
+        - list [ref=f9e47]:
+          - listitem [ref=f9e48]:
+            - button "메시지" [ref=f9e52] [cursor=pointer]:
+              - img "받은 편지함" [ref=f9e53]
+          - listitem [ref=f9e58]:
+            - button "알림" [ref=f9e65] [cursor=pointer]:
+              - img "알림" [ref=f9e66]
+          - listitem [ref=f9e72] [cursor=pointer]:
+            - link "이 주원 님의 프로필" [ref=f9e75]:
+              - /url: https://www.behance.net/7b88fbcd
+            - generic:
+              - generic:
+                - button "사용자 옵션 열기"
+        - generic [ref=f9e76]:
+          - link "adobe.com으로 이동" [ref=f9e79] [cursor=pointer]:
+            - /url: https://www.adobe.com?promoid=RTQCN3LX
+          - generic:
+            - generic:
+              - button "Adobe 옵션 열기"
+    - generic [ref=f9e91]:
+      - main [ref=f9e92]:
+        - generic [ref=f9e94]:
+          - generic [ref=f9e96]:
+            - button "검색 결과를 필터링하세요. 필터와 결과 사이를 전환하려면 F6 키를 누르세요." [ref=f9e97] [cursor=pointer]:
+              - generic [ref=f9e102]: 필터
+            - generic [ref=f9e105]:
+              - form "Behance 검색" [ref=f9e111]:
+                - generic:
+                  - generic [ref=f9e112] [cursor=pointer]:
+                    - switch "webdesign 팔로우" [ref=f9e115]:
+                      - img "태그 추가" [ref=f9e116]
+                    - button "webdesign" [ref=f9e123]
+                  - combobox "Behance 검색": webdesign
+                - button "검색 지우기" [ref=f9e125] [cursor=pointer]
+              - navigation [ref=f9e128]:
+                - generic [ref=f9e129]:
+                  - link "프로젝트" [ref=f9e130] [cursor=pointer]:
+                    - /url: /search/projects/webdesign
+                  - link "인물" [ref=f9e131] [cursor=pointer]:
+                    - /url: /search/users/webdesign
+                  - link "에셋" [ref=f9e132] [cursor=pointer]:
+                    - /url: /search/assets/webdesign
+                  - link "이미지" [ref=f9e133] [cursor=pointer]:
+                    - /url: /search/images/webdesign
+                - button "이미지로 검색" [disabled] [ref=f9e136]
+            - button "정렬 - Most Recent" [ref=f9e142] [cursor=pointer]:
+              - generic [ref=f9e146]: 최신순
+          - region "검색 결과" [ref=f9e154]:
+            - generic [ref=f9e157]:
+              - region "추천 태그" [ref=f9e158]:
+                - generic [ref=f9e159]:
+                  - link "website" [ref=f9e160] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20website?sort=published_date
+                  - link "landing page" [ref=f9e163] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20landing%20page?sort=published_date
+                  - link "website design" [ref=f9e166] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20website%20design?sort=published_date
+                  - link "ui/ux" [ref=f9e169] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20ui%2Fux?sort=published_date
+                  - link "figma" [ref=f9e172] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20figma?sort=published_date
+                  - link "ui design" [ref=f9e175] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20ui%20design?sort=published_date
+                  - link "design" [ref=f9e178] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20design?sort=published_date
+                  - link "user interface" [ref=f9e181] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20user%20interface?sort=published_date
+                  - link "wordpress" [ref=f9e184] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20wordpress?sort=published_date
+                  - link "ux design" [ref=f9e187] [cursor=pointer]:
+                    - /url: /search/projects/webdesign%20ux%20design?sort=published_date
+              - region "검색 결과 수 및 필터" [ref=f9e190]:
+                - generic [ref=f9e191]: 10,000+ 결과 ("webdesign"에 대해)
+                - button "모든 필터 지우기" [ref=f9e192] [cursor=pointer]
+                - region "필터 태그"
+              - feed "프로젝트" [ref=f9e194]:
+                - article [ref=f9e195]:
+                  - generic "BAERSOUL Minimalist Ecommerce Website" [ref=f9e198]:
+                    - generic [ref=f9e199]:
+                      - generic [ref=f9e200]:
+                        - generic [ref=f9e201]:
+                          - generic:
+                            - img "BAERSOUL Minimalist Ecommerce Website"
+                          - button "무드보드에 추가 - BAERSOUL Minimalist Ecommerce Website 저장" [ref=f9e205] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - BAERSOUL Minimalist Ecommerce Website" [ref=f9e209] [cursor=pointer]:
+                          - /url: /gallery/259444015/BAERSOUL-Minimalist-Ecommerce-Website?tracking_source=search_projects_published_date|webdesign&l=0
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - BAERSOUL Minimalist Ecommerce Website" [ref=f9e210] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259444015/BAERSOUL-Minimalist-Ecommerce-Website?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: BAERSOUL Minimalist Ecommerce Website
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: BAERSOUL Minimalist Ecommerce Website에 대해 0개 평가
+                                - generic [aria-hidden]: "2"
+                                - generic: BAERSOUL Minimalist Ecommerce Website에 대해 조회수 2회
+                            - link "Michael Bonnah" [ref=f9e216] [cursor=pointer]:
+                              - /url: https://www.behance.net/amazingmotiver?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e217]:
+                  - generic "IdeaS - Web Design | Clair et Net" [ref=f9e220]:
+                    - generic [ref=f9e221]:
+                      - generic [ref=f9e222]:
+                        - generic [ref=f9e223]:
+                          - generic:
+                            - img "IdeaS - Web Design | Clair et Net"
+                          - button "무드보드에 추가 - IdeaS - Web Design | Clair et Net 저장" [ref=f9e227] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - IdeaS - Web Design | Clair et Net" [ref=f9e231] [cursor=pointer]:
+                          - /url: /gallery/259442125/IdeaS-Web-Design-Clair-et-Net?tracking_source=search_projects_published_date|webdesign&l=1
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - IdeaS - Web Design | Clair et Net" [ref=f9e232] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259442125/IdeaS-Web-Design-Clair-et-Net?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: IdeaS - Web Design | Clair et Net
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: IdeaS - Web Design | Clair et Net에 대해 0개 평가
+                                - generic [aria-hidden]: "2"
+                                - generic: IdeaS - Web Design | Clair et Net에 대해 조회수 2회
+                            - link "Audrey Bocquez" [ref=f9e238] [cursor=pointer]:
+                              - /url: https://www.behance.net/audreybocquez3?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e239]:
+                  - generic "UI/UX Design Mobile Application | Bali trips" [ref=f9e242]:
+                    - generic [ref=f9e243]:
+                      - generic [ref=f9e244]:
+                        - generic [ref=f9e245]:
+                          - generic:
+                            - img "UI/UX Design Mobile Application | Bali trips"
+                          - button "무드보드에 추가 - UI/UX Design Mobile Application | Bali trips 저장" [ref=f9e249] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - UI/UX Design Mobile Application | Bali trips" [ref=f9e253] [cursor=pointer]:
+                          - /url: /gallery/259438815/UIUX-Design-Mobile-Application-Bali-trips?tracking_source=search_projects_published_date|webdesign&l=2
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - UI/UX Design Mobile Application | Bali trips" [ref=f9e254] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259438815/UIUX-Design-Mobile-Application-Bali-trips?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: UI/UX Design Mobile Application | Bali t...
+                              - generic:
+                                - generic [aria-hidden]: "1"
+                                - generic: UI/UX Design Mobile Application | Bali trips에 대해 1개 평가
+                                - generic [aria-hidden]: "3"
+                                - generic: UI/UX Design Mobile Application | Bali trips에 대해 조회수 3회
+                            - link "seif Ehab" [ref=f9e260] [cursor=pointer]:
+                              - /url: https://www.behance.net/seifoooo?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e261]:
+                  - generic "Save A Meal – Food Rescue Mobile App UI/UX Design" [ref=f9e264]:
+                    - generic [ref=f9e265]:
+                      - generic [ref=f9e266]:
+                        - generic [ref=f9e267]:
+                          - generic:
+                            - img "Save A Meal – Food Rescue Mobile App UI/UX Design"
+                          - button "무드보드에 추가 - Save A Meal – Food Rescue Mobile App UI/UX Design 저장" [ref=f9e271] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Save A Meal – Food Rescue Mobile App UI/UX Design" [ref=f9e275] [cursor=pointer]:
+                          - /url: /gallery/259437039/Save-A-Meal-Food-Rescue-Mobile-App-UIUX-Design?tracking_source=search_projects_published_date|webdesign&l=3
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Save A Meal – Food Rescue Mobile App UI/UX Design" [ref=f9e276] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259437039/Save-A-Meal-Food-Rescue-Mobile-App-UIUX-Design?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Save A Meal – Food Rescue Mobile App UI/...
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: Save A Meal – Food Rescue Mobile App UI/UX Design에 대해 0개 평가
+                                - generic [aria-hidden]: "5"
+                                - generic: Save A Meal – Food Rescue Mobile App UI/UX Design에 대해 조회수 5회
+                            - link "Mohamed Ahmed" [ref=f9e282] [cursor=pointer]:
+                              - /url: https://www.behance.net/mohamedahmed335?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e283]:
+                  - generic "Tuffeau, site web de maçonnerie en Touraine" [ref=f9e286]:
+                    - generic [ref=f9e287]:
+                      - generic [ref=f9e288]:
+                        - generic [ref=f9e289]:
+                          - generic:
+                            - img "Tuffeau, site web de maçonnerie en Touraine"
+                          - button "무드보드에 추가 - Tuffeau, site web de maçonnerie en Touraine 저장" [ref=f9e293] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Tuffeau, site web de maçonnerie en Touraine" [ref=f9e297] [cursor=pointer]:
+                          - /url: /gallery/259429123/Tuffeau-site-web-de-maconnerie-en-Touraine?tracking_source=search_projects_published_date|webdesign&l=4
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Tuffeau, site web de maçonnerie en Touraine" [ref=f9e298] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259429123/Tuffeau-site-web-de-maconnerie-en-Touraine?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Tuffeau, site web de maçonnerie en Toura...
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: Tuffeau, site web de maçonnerie en Touraine에 대해 0개 평가
+                                - generic [aria-hidden]: "2"
+                                - generic: Tuffeau, site web de maçonnerie en Touraine에 대해 조회수 2회
+                            - link "Sandro Gomes" [ref=f9e304] [cursor=pointer]:
+                              - /url: https://www.behance.net/sandrogomes17?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e305]:
+                  - generic "ClipAI – AI Video Clipping Platform UI/UX Design" [ref=f9e308]:
+                    - generic [ref=f9e309]:
+                      - generic [ref=f9e310]:
+                        - generic [ref=f9e311]:
+                          - generic:
+                            - img "ClipAI – AI Video Clipping Platform UI/UX Design"
+                          - button "무드보드에 추가 - ClipAI – AI Video Clipping Platform UI/UX Design 저장" [ref=f9e315] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - ClipAI – AI Video Clipping Platform UI/UX Design" [ref=f9e319] [cursor=pointer]:
+                          - /url: /gallery/259429171/ClipAI-AI-Video-Clipping-Platform-UIUX-Design?tracking_source=search_projects_published_date|webdesign&l=5
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - ClipAI – AI Video Clipping Platform UI/UX Design" [ref=f9e320] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259429171/ClipAI-AI-Video-Clipping-Platform-UIUX-Design?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: ClipAI – AI Video Clipping Platform UI/U...
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: ClipAI – AI Video Clipping Platform UI/UX Design에 대해 0개 평가
+                                - generic [aria-hidden]: "2"
+                                - generic: ClipAI – AI Video Clipping Platform UI/UX Design에 대해 조회수 2회
+                            - link "Israt Rimpi" [ref=f9e326] [cursor=pointer]:
+                              - /url: https://www.behance.net/isratrimpi?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e327]:
+                  - generic "Cleaning Website landing page" [ref=f9e330]:
+                    - generic [ref=f9e331]:
+                      - generic [ref=f9e332]:
+                        - generic [ref=f9e333]:
+                          - generic:
+                            - img "Cleaning Website landing page"
+                          - button "무드보드에 추가 - Cleaning Website landing page 저장" [ref=f9e337] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Cleaning Website landing page" [ref=f9e341] [cursor=pointer]:
+                          - /url: /gallery/259422655/Cleaning-Website-landing-page?tracking_source=search_projects_published_date|webdesign&l=6
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Cleaning Website landing page" [ref=f9e342] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259422655/Cleaning-Website-landing-page?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Cleaning Website landing page
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: Cleaning Website landing page에 대해 0개 평가
+                                - generic [aria-hidden]: "2"
+                                - generic: Cleaning Website landing page에 대해 조회수 2회
+                            - link "Afsana Yasmin" [ref=f9e348] [cursor=pointer]:
+                              - /url: https://www.behance.net/afsanayasmin333?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e349]:
+                  - generic "Brenner CTO Advisory" [ref=f9e352]:
+                    - generic [ref=f9e353]:
+                      - generic [ref=f9e354]:
+                        - generic [ref=f9e355]:
+                          - generic:
+                            - img "Brenner CTO Advisory"
+                          - button "무드보드에 추가 - Brenner CTO Advisory 저장" [ref=f9e359] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Brenner CTO Advisory" [ref=f9e363] [cursor=pointer]:
+                          - /url: /gallery/259421185/Brenner-CTO-Advisory?tracking_source=search_projects_published_date|webdesign&l=7
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Brenner CTO Advisory" [ref=f9e364] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259421185/Brenner-CTO-Advisory?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Brenner CTO Advisory
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: Brenner CTO Advisory에 대해 0개 평가
+                                - generic [aria-hidden]: "2"
+                                - generic: Brenner CTO Advisory에 대해 조회수 2회
+                            - link "Yasmine Ruffehe" [ref=f9e370] [cursor=pointer]:
+                              - /url: https://www.behance.net/yasmineruffehe1?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e371]:
+                  - generic "Landing Page - Psiquiatra" [ref=f9e374]:
+                    - generic [ref=f9e375]:
+                      - generic [ref=f9e376]:
+                        - generic [ref=f9e377]:
+                          - generic:
+                            - img "Landing Page - Psiquiatra"
+                          - button "무드보드에 추가 - Landing Page - Psiquiatra 저장" [ref=f9e381] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Landing Page - Psiquiatra" [ref=f9e385] [cursor=pointer]:
+                          - /url: /gallery/259418615/Landing-Page-Psiquiatra?tracking_source=search_projects_published_date|webdesign&l=8
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Landing Page - Psiquiatra" [ref=f9e386] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259418615/Landing-Page-Psiquiatra?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Landing Page - Psiquiatra
+                              - generic:
+                                - generic [aria-hidden]: "1"
+                                - generic: Landing Page - Psiquiatra에 대해 1개 평가
+                                - generic [aria-hidden]: "3"
+                                - generic: Landing Page - Psiquiatra에 대해 조회수 3회
+                            - link "Jadson Morfim Bernardo" [ref=f9e392] [cursor=pointer]:
+                              - /url: https://www.behance.net/jadsonmorfim?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e393]:
+                  - generic "Corfecali website" [ref=f9e396]:
+                    - generic [ref=f9e397]:
+                      - generic [ref=f9e398]:
+                        - generic [ref=f9e399]:
+                          - generic:
+                            - img "Corfecali website"
+                          - button "무드보드에 추가 - Corfecali website 저장" [ref=f9e403] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Corfecali website" [ref=f9e407] [cursor=pointer]:
+                          - /url: /gallery/259413869/Corfecali-website?tracking_source=search_projects_published_date|webdesign&l=9
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Corfecali website" [ref=f9e408] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259413869/Corfecali-website?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Corfecali website
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: Corfecali website에 대해 0개 평가
+                                - generic [aria-hidden]: "2"
+                                - generic: Corfecali website에 대해 조회수 2회
+                            - link "Giancarlo Zamora Ibarra" [ref=f9e414] [cursor=pointer]:
+                              - /url: https://www.behance.net/gianspring?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e415]:
+                  - generic "B2B Web Design Agency" [ref=f9e418]:
+                    - generic [ref=f9e419]:
+                      - generic [ref=f9e420]:
+                        - generic [ref=f9e421]:
+                          - generic:
+                            - img "B2B Web Design Agency"
+                          - button "무드보드에 추가 - B2B Web Design Agency 저장" [ref=f9e427] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - B2B Web Design Agency" [ref=f9e431] [cursor=pointer]:
+                          - /url: /gallery/259413025/B2B-Web-Design-Agency?tracking_source=search_projects_published_date|webdesign&l=10
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - B2B Web Design Agency" [ref=f9e432] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259413025/B2B-Web-Design-Agency?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: B2B Web Design Agency
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: B2B Web Design Agency에 대해 0개 평가
+                                - generic [aria-hidden]: "2"
+                                - generic: B2B Web Design Agency에 대해 조회수 2회
+                            - link "Webdesign Discovery" [ref=f9e438] [cursor=pointer]:
+                              - /url: https://www.behance.net/WebDesignDiscoveryIN?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e439]:
+                  - generic "Taste Buds Kitchen – Website Design" [ref=f9e442]:
+                    - generic [ref=f9e443]:
+                      - generic [ref=f9e444]:
+                        - generic [ref=f9e445]:
+                          - generic:
+                            - img "Taste Buds Kitchen – Website Design"
+                          - button "무드보드에 추가 - Taste Buds Kitchen – Website Design 저장" [ref=f9e449] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Taste Buds Kitchen – Website Design" [ref=f9e453] [cursor=pointer]:
+                          - /url: /gallery/259411089/Taste-Buds-Kitchen-Website-Design?tracking_source=search_projects_published_date|webdesign&l=11
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Taste Buds Kitchen – Website Design" [ref=f9e454] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259411089/Taste-Buds-Kitchen-Website-Design?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Taste Buds Kitchen – Website Design
+                              - generic:
+                                - generic [aria-hidden]: "1"
+                                - generic: Taste Buds Kitchen – Website Design에 대해 1개 평가
+                                - generic [aria-hidden]: "3"
+                                - generic: Taste Buds Kitchen – Website Design에 대해 조회수 3회
+                            - link "naresh morajkar" [ref=f9e460] [cursor=pointer]:
+                              - /url: https://www.behance.net/velladesigner?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e461]:
+                  - generic "Weingut Appel – Website & Online-Shop an der Saar" [ref=f9e464]:
+                    - generic [ref=f9e465]:
+                      - generic [ref=f9e466]:
+                        - generic [ref=f9e467]:
+                          - generic:
+                            - img "Weingut Appel – Website & Online-Shop an der Saar"
+                          - button "무드보드에 추가 - Weingut Appel – Website & Online-Shop an der Saar 저장" [ref=f9e471] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Weingut Appel – Website & Online-Shop an der Saar" [ref=f9e475] [cursor=pointer]:
+                          - /url: /gallery/259409931/Weingut-Appel-Website-Online-Shop-an-der-Saar?tracking_source=search_projects_published_date|webdesign&l=12
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Weingut Appel – Website & Online-Shop an der Saar" [ref=f9e476] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259409931/Weingut-Appel-Website-Online-Shop-an-der-Saar?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Weingut Appel – Website & Online-Shop an...
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: Weingut Appel – Website & Online-Shop an der Saar에 대해 0개 평가
+                                - generic [aria-hidden]: "2"
+                                - generic: Weingut Appel – Website & Online-Shop an der Saar에 대해 조회수 2회
+                            - link "Kai Hillmann" [ref=f9e482] [cursor=pointer]:
+                              - /url: https://www.behance.net/kaihillmann?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e483]:
+                  - generic "Construction and Home Service Website Webflow Template" [ref=f9e486]:
+                    - generic [ref=f9e487]:
+                      - generic [ref=f9e488]:
+                        - generic [ref=f9e489]:
+                          - generic:
+                            - img "Construction and Home Service Website Webflow Template"
+                          - button "무드보드에 추가 - Construction and Home Service Website Webflow Template 저장" [ref=f9e493] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Construction and Home Service Website Webflow Template" [ref=f9e497] [cursor=pointer]:
+                          - /url: /gallery/259408389/Construction-and-Home-Service-Website-Webflow-Template?tracking_source=search_projects_published_date|webdesign&l=13
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Construction and Home Service Website Webflow Template" [ref=f9e498] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259408389/Construction-and-Home-Service-Website-Webflow-Template?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Construction and Home Service Website We...
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: Construction and Home Service Website Webflow Template에 대해 0개 평가
+                                - generic [aria-hidden]: "4"
+                                - generic: Construction and Home Service Website Webflow Template에 대해 조회수 4회
+                            - link "Themetech Mount" [ref=f9e504] [cursor=pointer]:
+                              - /url: https://www.behance.net/themetechmount18?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e505]:
+                  - generic "Главная страница сайта tatskom" [ref=f9e508]:
+                    - generic [ref=f9e509]:
+                      - generic [ref=f9e510]:
+                        - generic [ref=f9e511]:
+                          - generic:
+                            - img "Главная страница сайта tatskom"
+                          - button "무드보드에 추가 - Главная страница сайта tatskom 저장" [ref=f9e515] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Главная страница сайта tatskom" [ref=f9e519] [cursor=pointer]:
+                          - /url: /gallery/259356259/glavnaja-stranica-sajta-tatskom?tracking_source=search_projects_published_date|webdesign&l=14
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Главная страница сайта tatskom" [ref=f9e520] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259356259/glavnaja-stranica-sajta-tatskom?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Главная страница сайта tatskom
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: Главная страница сайта tatskom에 대해 0개 평가
+                                - generic [aria-hidden]: "4"
+                                - generic: Главная страница сайта tatskom에 대해 조회수 4회
+                            - link "Анна Андюкаева" [ref=f9e526] [cursor=pointer]:
+                              - /url: https://www.behance.net/andyukaeva?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e527]:
+                  - generic "Wagner Bitburg – Website-Relaunch für Haustechnik" [ref=f9e530]:
+                    - generic [ref=f9e531]:
+                      - generic [ref=f9e532]:
+                        - generic [ref=f9e533]:
+                          - generic:
+                            - img "Wagner Bitburg – Website-Relaunch für Haustechnik"
+                          - button "무드보드에 추가 - Wagner Bitburg – Website-Relaunch für Haustechnik 저장" [ref=f9e537] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Wagner Bitburg – Website-Relaunch für Haustechnik" [ref=f9e541] [cursor=pointer]:
+                          - /url: /gallery/259406431/Wagner-Bitburg-Website-Relaunch-fuer-Haustechnik?tracking_source=search_projects_published_date|webdesign&l=15
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Wagner Bitburg – Website-Relaunch für Haustechnik" [ref=f9e542] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259406431/Wagner-Bitburg-Website-Relaunch-fuer-Haustechnik?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Wagner Bitburg – Website-Relaunch für Ha...
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: Wagner Bitburg – Website-Relaunch für Haustechnik에 대해 0개 평가
+                                - generic [aria-hidden]: "3"
+                                - generic: Wagner Bitburg – Website-Relaunch für Haustechnik에 대해 조회수 3회
+                            - button "여러 소유자" [ref=f9e547] [cursor=pointer]
+                - article [ref=f9e548]:
+                  - generic "Portfolio UX/UI design" [ref=f9e551]:
+                    - generic [ref=f9e552]:
+                      - generic [ref=f9e553]:
+                        - generic [ref=f9e554]:
+                          - generic:
+                            - img "Portfolio UX/UI design"
+                          - button "무드보드에 추가 - Portfolio UX/UI design 저장" [ref=f9e558] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Portfolio UX/UI design" [ref=f9e562] [cursor=pointer]:
+                          - /url: /gallery/259404929/Portfolio-UXUI-design?tracking_source=search_projects_published_date|webdesign&l=16
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Portfolio UX/UI design" [ref=f9e563] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259404929/Portfolio-UXUI-design?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Portfolio UX/UI design
+                              - generic:
+                                - generic [aria-hidden]: "1"
+                                - generic: Portfolio UX/UI design에 대해 1개 평가
+                                - generic [aria-hidden]: "15"
+                                - generic: Portfolio UX/UI design에 대해 조회수 15회
+                            - link "Amélie Mercier" [ref=f9e569] [cursor=pointer]:
+                              - /url: https://www.behance.net/ameliemercier4?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e570]:
+                  - generic "Jonarin | Website Design & Digital Experience" [ref=f9e573]:
+                    - generic [ref=f9e574]:
+                      - generic [ref=f9e575]:
+                        - generic [ref=f9e576]:
+                          - generic:
+                            - img "Jonarin | Website Design & Digital Experience"
+                          - button "무드보드에 추가 - Jonarin | Website Design & Digital Experience 저장" [ref=f9e580] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Jonarin | Website Design & Digital Experience" [ref=f9e584] [cursor=pointer]:
+                          - /url: /gallery/259399601/Jonarin-Website-Design-Digital-Experience?tracking_source=search_projects_published_date|webdesign&l=17
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Jonarin | Website Design & Digital Experience" [ref=f9e585] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259399601/Jonarin-Website-Design-Digital-Experience?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Jonarin | Website Design & Digital Exper...
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: Jonarin | Website Design & Digital Experience에 대해 0개 평가
+                                - generic [aria-hidden]: "4"
+                                - generic: Jonarin | Website Design & Digital Experience에 대해 조회수 4회
+                            - link "Ideo Graphics" [ref=f9e591] [cursor=pointer]:
+                              - /url: https://www.behance.net/ideographics?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e592]:
+                  - generic "Web Template" [ref=f9e595]:
+                    - generic [ref=f9e596]:
+                      - generic [ref=f9e597]:
+                        - generic [ref=f9e598]:
+                          - generic:
+                            - img "Web Template"
+                          - button "무드보드에 추가 - Web Template 저장" [ref=f9e602] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Web Template" [ref=f9e606] [cursor=pointer]:
+                          - /url: /gallery/259399041/Web-Template?tracking_source=search_projects_published_date|webdesign&l=18
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Web Template" [ref=f9e607] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259399041/Web-Template?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Web Template
+                              - generic:
+                                - generic [aria-hidden]: "1"
+                                - generic: Web Template에 대해 1개 평가
+                                - generic [aria-hidden]: "5"
+                                - generic: Web Template에 대해 조회수 5회
+                            - link "Nishant Kumar singh" [ref=f9e613] [cursor=pointer]:
+                              - /url: https://www.behance.net/nishantkumars12?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e614]:
+                  - generic "Nova Custom Blinds | Website UI/UX Design" [ref=f9e617]:
+                    - generic [ref=f9e618]:
+                      - generic [ref=f9e619]:
+                        - generic [ref=f9e620]:
+                          - generic:
+                            - img "Nova Custom Blinds | Website UI/UX Design"
+                          - button "무드보드에 추가 - Nova Custom Blinds | Website UI/UX Design 저장" [ref=f9e624] [cursor=pointer]: 저장
+                        - link "프로젝트로의 링크 - Nova Custom Blinds | Website UI/UX Design" [ref=f9e628] [cursor=pointer]:
+                          - /url: /gallery/259398697/Nova-Custom-Blinds-Website-UIUX-Design?tracking_source=search_projects_published_date|webdesign&l=19
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - link "프로젝트로의 링크 - Nova Custom Blinds | Website UI/UX Design" [ref=f9e629] [cursor=pointer]:
+                                - /url: https://www.behance.net/gallery/259398697/Nova-Custom-Blinds-Website-UIUX-Design?tracking_source=search_projects_published_date%7Cwebdesign
+                                - text: Nova Custom Blinds | Website UI/UX Design
+                              - generic:
+                                - generic [aria-hidden]: "0"
+                                - generic: Nova Custom Blinds | Website UI/UX Design에 대해 0개 평가
+                                - generic [aria-hidden]: "3"
+                                - generic: Nova Custom Blinds | Website UI/UX Design에 대해 조회수 3회
+                            - link "Tara Kumari" [ref=f9e635] [cursor=pointer]:
+                              - /url: https://www.behance.net/sink-in?tracking_source=search_projects_published_date%7Cwebdesign
+                - article [ref=f9e636]
+      - contentinfo "기본" [ref=f9e646]:
+        - generic [ref=f9e647]:
+          - link "메인 콘텐츠로 이동" [ref=f9e648] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - button "Behance 추가 정보" [ref=f9e652] [cursor=pointer]
+          - 'button "현재 선택된 언어: 한국어" [ref=f9e656] [cursor=pointer]':
+            - generic [ref=f9e661]: 한국어
+          - list [ref=f9e663]:
+            - listitem [ref=f9e664] [cursor=pointer]:
+              - link [ref=f9e665]:
+                - /url: /pro?tracking_source=footer_pro_marketing_page_search_projects
+                - paragraph [ref=f9e666]: Behance Pro 사용해 보기
+          - list [ref=f9e668]:
+            - listitem [ref=f9e669]:
+              - link [ref=f9e670] [cursor=pointer]:
+                - /url: https://www.adobe.com/legal/terms.html
+                - paragraph [ref=f9e671]: 사용약관
+            - listitem [ref=f9e672]:
+              - link [ref=f9e673] [cursor=pointer]:
+                - /url: https://www.adobe.com/privacy.html
+                - paragraph [ref=f9e674]: 개인정보
+            - listitem [ref=f9e675]:
+              - link [ref=f9e676] [cursor=pointer]:
+                - /url: /misc/community?tracking_source=footer_infinity_search_projects
+                - paragraph [ref=f9e677]: 커뮤니티
+            - listitem [ref=f9e678]:
+              - link [ref=f9e679] [cursor=pointer]:
+                - /url: https://help.behance.net/
+                - paragraph [ref=f9e680]: 도움말
+            - listitem [ref=f9e681]:
+              - button "쿠키 환경 설정" [ref=f9e682] [cursor=pointer]
+            - listitem [ref=f9e683]:
+              - link [ref=f9e684] [cursor=pointer]:
+                - /url: https://www.adobe.com/privacy/us-rights.html
+                - paragraph [ref=f9e685]: 내 개인 정보를 판매하거나 공유하지 말 것
+          - generic [ref=f9e686]:
+            - link "adobe.com으로 이동" [ref=f9e689] [cursor=pointer]:
+              - /url: https://www.adobe.com?promoid=RYGDMYVW
+            - generic:
+              - generic:
+                - button "Adobe 옵션 열기":
+                  - generic [ref=f9e701] [cursor=pointer]

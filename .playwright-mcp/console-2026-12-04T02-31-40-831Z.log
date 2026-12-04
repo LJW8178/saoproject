@@ -1,0 +1,5 @@
+[    7633ms] [LOG] A_meta {at: 7623.700000001118, elementsFromPoint: Object} @ https://skunkworks.co.kr/:4700
+[    7633ms] [TABLE] [Object, Object, Object, Object, Object] @ https://skunkworks.co.kr/:4701
+[    7634ms] [LOG] B_meta {at: 7624.4000000003725, elementsFromPoint: Object} @ https://skunkworks.co.kr/:4702
+[    7634ms] [TABLE] [Object, Object, Object, Object, Object] @ https://skunkworks.co.kr/:4703
+[    7634ms] [LOG] [SW-DIAG] same-node-check {section3Visual_sameNode: true, panelC_sameNode: true, section3_vs_panelC_in_B: false} @ https://skunkworks.co.kr/:4708
